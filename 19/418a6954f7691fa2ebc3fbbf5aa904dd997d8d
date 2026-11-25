@@ -1,0 +1,19 @@
+app/components/TasteFinder.vue
+  s_1dd2fe4b05baaa::t_9bd54e37671af1 279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "19418a6954f7691fa2ebc3fbbf5aa904dd997d8d",
+  "prompts": {},
+  "sessions": {
+    "s_1dd2fe4b05baaa": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e5b1f627-9296-4de5-8104-e95276248f9e",
+        "model": "grok-4.7"
+      },
+      "human_author": "toms <toms@spiralsolutions.com>"
+    }
+  }
+}
