@@ -75,7 +75,7 @@ useJsonLd(
     <Breadcrumbs
       :items="[
         { label: 'בית', to: '/' },
-        { label: 'ארכיון נטפליקס', to: '/netflix' },
+        { label: 'ארכיון חודשי', to: '/netflix' },
         { label: `${page.monthLabel} ${page.year}` },
       ]"
     />
@@ -88,14 +88,7 @@ useJsonLd(
       זו רשימת הדגמה. המדריך החודשי המלא יחליף אותה כשהנתונים יעודכנו.
     </p>
 
-    <ContentRenderer v-if="page" :value="page" class="prose prose-invert mt-6 max-w-none" />
-
-    <div v-if="page.editorsNote" class="editor-note mt-6">
-      <span class="editor-note-icon">🌙</span>
-      <p><strong>{{ page.editorsNote.label }}</strong> {{ page.editorsNote.body }}</p>
-    </div>
-
-    <MonthlyPicks :series="page.series" />
+    <ContentRenderer v-if="page" :value="page" class="month-guide mt-8" />
 
     <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       <SeriesCard
@@ -110,6 +103,7 @@ useJsonLd(
         :genres="item.genres"
         :trailer-youtube-id="item.trailerYoutubeId"
         :editor-review="item.editorReview"
+        :tmdb-id="item.tmdbId"
         :is-new="!page.isFallback && isNewThisMonth(item.firstAirDate, page.slug)"
         @open-modal="open(item)"
       />
@@ -125,25 +119,3 @@ useJsonLd(
     </section>
   </div>
 </template>
-
-<style scoped>
-.editor-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-  padding: 1rem 1.25rem;
-  background: linear-gradient(135deg, rgba(232, 163, 61, 0.08), rgba(214, 69, 69, 0.05));
-  border: 1px solid rgba(232, 163, 61, 0.25);
-  border-radius: 0.75rem;
-  font-size: 0.9rem;
-  line-height: 1.7;
-  color: rgba(245, 240, 232, 0.9);
-}
-.editor-note-icon {
-  font-size: 1.1rem;
-  flex-shrink: 0;
-}
-.editor-note p {
-  margin: 0;
-}
-</style>

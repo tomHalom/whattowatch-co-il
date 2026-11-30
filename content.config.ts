@@ -84,6 +84,18 @@ export default defineContentConfig({
         series: z.array(seriesEntry),
       }),
     }),
+    // הערות צפייה מקוריות לפי סדרה. נשמרות בנפרד מהמדריך החודשי
+    // כדי שהרצה חוזרת של fetchTopSeries לא תמחק אותן.
+    seriesReadings: defineCollection({
+      type: 'data',
+      source: 'series-readings.json',
+      schema: z.object({
+        readings: z.array(z.object({
+          tmdbId: z.number(),
+          reading: z.string(),
+        })),
+      }),
+    }),
     genreShowcases: defineCollection({
       type: 'data',
       source: 'genres/*.json',

@@ -6,6 +6,7 @@ import {
   buildFallbackTopTen,
   buildFaq,
   buildMarkdown,
+  buildMonthGuide,
   monthWindow,
   candidateScore,
   selectBalancedTopTen,
@@ -171,9 +172,24 @@ describe('fetchTopSeries fallback content', () => {
     expect(markdown).toContain('provider: netflix')
     expect(markdown).toContain('slug: 2026-07')
     expect(markdown.match(/rank: \d+/g)).toHaveLength(10)
-    expect(markdown).toContain('איזה סדרה כדאי להתחיל הערב')
+    expect(markdown).not.toContain('איזה סדרה כדאי להתחיל הערב')
+    expect(markdown).toContain('דברים מוזרים')
+    expect(markdown).toContain('דארק')
+    const body = markdown.split(/^---$/m).pop()
+    expect(body.trim().split(/\s+/).filter(Boolean).length).toBeGreaterThan(120)
     // בכוונה בלי כותרת H1 בגוף ה-markdown — נמנעים מ-H1 כפול, כי
     // הכותרת הראשית של העמוד מגיעה מקומפוננטת MonthHeading.
     expect(markdown).not.toMatch(/^# /m)
+  })
+
+  it('builds a different guide when the series list changes', () => {
+    const series = buildFallbackTopTen()
+    const other = series.map((item, index) => (
+      index === 0 ? { ...item, nameHe: 'סדרה אחרת לגמרי' } : item
+    ))
+    const first = buildMonthGuide({ monthLabel: 'יולי', year: 2026, series })
+    const second = buildMonthGuide({ monthLabel: 'יולי', year: 2026, series: other })
+    expect(first).not.toBe(second)
+    expect(second).toContain('סדרה אחרת לגמרי')
   })
 })

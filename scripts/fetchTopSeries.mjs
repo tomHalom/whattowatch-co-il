@@ -620,7 +620,51 @@ function monthAiSummary(monthLabel, year) {
   return `10 הסדרות שצוות הבינג'יונרים המוסמכים שלנו ממליץ עליהן בנטפליקס לחודש ${monthLabel} ${year} — עם טריילרים, דירוגים, ביקורת עורך וז'אנרים.`
 }
 
-function buildMarkdown({ slug, monthLabel, year, series, faq, editorsNote, isFallback }) {
+const THIN_MONTH_INTRO = 'איזה סדרה כדאי להתחיל הערב?'
+
+function wordCount(text) {
+  return String(text || '').trim().split(/\s+/).filter(Boolean).length
+}
+
+function showLabel(item) {
+  return item?.nameHe || item?.name || 'הסדרה'
+}
+
+function buildMonthGuide({ monthLabel, year, series }) {
+  const list = series || []
+  const top = list[0]
+  const second = list[1] || top
+  const third = list[2] || second
+  const pick = list[4] || top
+  const withSeasons = list.filter((item) => Number(item?.seasons) > 0)
+  const longest = withSeasons.slice().sort((a, b) => b.seasons - a.seasons)[0] || list[list.length - 1] || top
+  const oneSeason = list.find((item) => Number(item?.seasons) === 1) || list[list.length - 1] || top
+  const genres = [...new Set(list.flatMap((item) => item.genres || []))].slice(0, 4)
+  const genreLine = genres.length ? genres.join(', ') : 'הז׳אנרים שברשימה'
+
+  return [
+    `${monthLabel} ${year} נפתח ב"${showLabel(top)}". לפני שבוחרים לפי המספר, שווה לשאול כמה ערבים פנויים יש לכם. המקום ברשימה הוא סדר קריאה, לא ציון, ומי שנמצאת למטה לא פחות טובה ממי שנמצאת למעלה.`,
+    `אחרי "${showLabel(top)}" מגיעות "${showLabel(second)}" ו"${showLabel(third)}". שלושתן נותנות כיוון שונה לאותו חודש, אז אין סיבה להתחיל תמיד מהמקום הראשון. אם השם הראשון לא מדבר אליכם, דלגו אליהן בלי לחשוב שפספסתם את הבחירה הנכונה.`,
+    `## מה דורש זמן`,
+    `"${showLabel(longest)}" היא ההתחייבות הארוכה יותר ברשימה. אם יש לכם רק ערב אחד, עדיף לא לפתוח אותה. "${showLabel(oneSeason)}" מתאימה יותר לערב בודד, כי אפשר להבין אם היא תופסת בלי להבטיח שבועות. הז׳אנרים שחוזרים החודש הם ${genreLine}.`,
+    `## לפי הלב, לא לפי המספר`,
+    `ההמלצה של העורך החודש היא "${showLabel(pick)}", גם אם היא לא במקום הראשון. היא שם כי הצוות חזר אליה, לא כי המספר לידה גבוה. תנו לה שני פרקים. אם היא לא מחזיקה, עזבו אותה ועברו ל"${showLabel(top)}" או ל"${showLabel(second)}" בערב אחר.`,
+    `אם אתם לא יודעים מאיפה להתחיל ב${monthLabel}: ערב קצר עם "${showLabel(oneSeason)}", ואם נשאר תיאבון, "${showLabel(pick)}" בסוף השבוע. "${showLabel(longest)}" יכולה לחכות למי שבאמת רוצה לצלול.`,
+  ].join('\n\n')
+}
+
+function preservedMonthGuide(slug) {
+  try {
+    const text = readFileSync(path.join(ROOT, 'content', 'netflix', `${slug}.he.md`), 'utf8')
+    const body = text.split(/^---$/m).pop() || ''
+    if (wordCount(body) >= 250 && !body.includes(THIN_MONTH_INTRO)) return body.trim()
+  } catch {
+    return ''
+  }
+  return ''
+}
+
+function buildMarkdown({ slug, monthLabel, year, series, faq, editorsNote, isFallback, intro }) {
   const frontmatter = {
     provider: 'netflix',
     slug,
@@ -635,13 +679,12 @@ function buildMarkdown({ slug, monthLabel, year, series, faq, editorsNote, isFal
 
   // בלי כותרת H1 בגוף ה-markdown בכוונה — ה-H1 היחיד בעמוד מגיע
   // מקומפוננטת MonthHeading (חודש/שנה בולטים), לא כפילות סמנטית.
-  const intro = `איזה סדרה כדאי להתחיל הערב? צוות הבינג'יונרים המוסמכים שלנו ריכז
-בקפידה את 10 הסדרות שהכי שווה לצפות בהן בנטפליקס בחודש ${monthLabel}
-${year}, כולל טריילר, דירוג, מספר עונות וביקורת עורך אישית לכל
-סדרה — כדי שתוכלו להחליט מה לצפות בלי לגלול באינסוף.
-`
+  // מדריך שנכתב ידנית נשמר. אחרת נבנה מדריך שמזכיר את הסדרות עצמן.
+  const guide = intro && wordCount(intro) >= 120 && !intro.includes(THIN_MONTH_INTRO)
+    ? intro.trim()
+    : buildMonthGuide({ monthLabel, year, series })
 
-  return `---\n${toYaml(frontmatter)}---\n\n${intro}`
+  return `---\n${toYaml(frontmatter)}---\n\n${guide}\n`
 }
 
 async function generateMonth({ year, monthIndex } = {}) {
@@ -666,7 +709,16 @@ async function generateMonth({ year, monthIndex } = {}) {
   const faq = buildFaq(monthLabel, y, series)
   const editorsNote = buildEditorsNote(series, monthLabel)
 
-  const markdown = buildMarkdown({ slug, monthLabel, year: y, series, faq, editorsNote, isFallback: usingFallback })
+  const markdown = buildMarkdown({
+    slug,
+    monthLabel,
+    year: y,
+    series,
+    faq,
+    editorsNote,
+    isFallback: usingFallback,
+    intro: preservedMonthGuide(slug) || undefined,
+  })
 
   const contentDir = path.join(ROOT, 'content', 'netflix')
   const dataDir = path.join(ROOT, 'public', 'data', 'netflix')
@@ -878,19 +930,19 @@ const GENRE_DEFS = {
     // לא מוצא אותו; מוסיפים חיפוש שם ידוע כתוסף.
     supplementalTitles: ['Hit & Run', 'The Spy', 'Losing Alice', 'Kupp', 'The Beauty Queen of Jerusalem'],
   },
-  halloween: {
+  christmas: {
     kind: 'curated',
     titles: [
-      'Wednesday',
-      'Haunted Hotel',
-      'Stranger Things',
-      'The Boroughs',
-      'Below',
-      'Black Mirror',
-      'The Chestnut Man',
-      'Monster: The Ed Gein Story',
-      'משאלות מוות',
-      'הארמון המזרחי',
+      'Dash & Lily',
+      'Hjem til jul',
+      'How to Ruin Christmas',
+      'Christmas Flow',
+      'Virgin River',
+      'Emily in Paris',
+      'Gilmore Girls: A Year in the Life',
+      'Sweet Magnolias',
+      'Bridgerton',
+      'Heartstopper',
     ],
   },
 }
@@ -1018,6 +1070,7 @@ export {
   buildFallbackTopTen,
   buildFaq,
   buildMarkdown,
+  buildMonthGuide,
   buildEditorReview,
   buildTemplateEditorReview,
   buildEditorsNote,

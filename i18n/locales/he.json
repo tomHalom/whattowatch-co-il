@@ -6,8 +6,8 @@
     "search": "חיפוש"
   },
   "home": {
-    "heroPrefix": "10 הסדרות הכי מומלצות בנטפליקס",
-    "heroCta": "לצפייה בטריילרים ובמדריך המלא",
+    "heroPrefix": "המדריך",
+    "heroCta": "אל העשר",
     "archiveTitle": "חודשים קודמים",
     "categoriesTitle": "קטגוריות נוספות",
     "categoriesSoon": "בקרוב: פלטפורמות סטרימינג נוספות, מוצרים חודשיים ואירועי ספורט"
@@ -18,7 +18,9 @@
     "rating": "דירוג",
     "position": "מקום",
     "newThisMonth": "חדש החודש",
-    "moreDetails": "פרטים נוספים"
+    "moreDetails": "תקציר וטריילר",
+    "openTrailer": "תקציר וטריילר",
+    "readGuide": "מדריך מלא"
   },
   "faq": {
     "title": "שאלות נפוצות"

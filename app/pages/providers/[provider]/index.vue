@@ -34,7 +34,7 @@ const GENRE_LINKS = [
   { slug: 'kids', label: 'ילדים', icon: '🧒' },
   { slug: 'anime', label: 'אנימה', icon: '⚔️' },
   { slug: 'israeli', label: 'ישראלי', icon: '🇮🇱' },
-  { slug: 'halloween', label: 'האלווין', icon: '🎃' },
+  { slug: 'christmas', label: 'חג המולד', icon: '🎄' },
 ]
 
 const faqItems = computed(() => {
@@ -126,14 +126,7 @@ if (latestMonth.value) {
         זו רשימת הדגמה. המדריך החודשי המלא יחליף אותה כשהנתונים יעודכנו.
       </p>
 
-      <ContentRenderer :value="latestMonth" class="prose prose-invert mt-6 max-w-none" />
-
-      <div v-if="latestMonth.editorsNote" class="editor-note mt-6">
-        <span class="editor-note-icon">🌙</span>
-        <p><strong>{{ latestMonth.editorsNote.label }}</strong> {{ latestMonth.editorsNote.body }}</p>
-      </div>
-
-      <MonthlyPicks :series="latestMonth.series" />
+      <ContentRenderer :value="latestMonth" class="month-guide mt-8" />
 
       <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         <SeriesCard
@@ -148,6 +141,7 @@ if (latestMonth.value) {
           :genres="item.genres"
           :trailer-youtube-id="item.trailerYoutubeId"
           :editor-review="item.editorReview"
+          :tmdb-id="item.tmdbId"
           :is-new="!latestMonth.isFallback && isNewThisMonth(item.firstAirDate, latestMonth.slug)"
           @open-modal="open(item)"
         />
@@ -157,29 +151,15 @@ if (latestMonth.value) {
 
       <!-- ── חיפוש לפי ז'אנר ─────────────────────────────────────────── -->
       <section id="genres" class="mt-10">
-        <h2 class="font-display text-xl font-bold text-milk-parchment">חפש לפי ז'אנר</h2>
+        <h2 class="font-display text-xl font-bold text-milk-parchment">לפי ז'אנר</h2>
         <div class="mt-4 flex flex-wrap gap-3">
-          <template v-if="providerSlug === 'netflix'">
-            <NuxtLink
-              to="/netflix/new"
-              class="flex items-center gap-2 rounded-lg border border-sunset-gold bg-charcoal-deep px-4 py-2.5 text-sm font-bold text-sunset-gold transition-all duration-200 hover:bg-sunset-gold hover:text-charcoal-night"
-            >
-              חדש על המדף
-            </NuxtLink>
-            <NuxtLink
-              to="/netflix/new-seasons"
-              class="flex items-center gap-2 rounded-lg border border-charcoal-line bg-charcoal-deep px-4 py-2.5 text-sm text-mist-grey transition-all duration-200 hover:border-sunset-gold hover:text-sunset-gold"
-            >
-              עונות חדשות
-            </NuxtLink>
-          </template>
           <NuxtLink
             v-for="g in GENRE_LINKS"
             :key="g.slug"
             :to="`/netflix/genre/${g.slug}`"
             class="flex items-center gap-2 rounded-lg border bg-charcoal-deep px-4 py-2.5 text-sm transition-all duration-200"
-            :class="g.slug === 'halloween'
-              ? 'border-amber-ember font-bold text-milk-parchment hover:bg-amber-ember hover:text-charcoal-night'
+            :class="g.slug === 'christmas'
+              ? 'border-sunset-gold font-bold text-milk-parchment hover:bg-sunset-gold hover:text-charcoal-night'
               : 'border-charcoal-line text-mist-grey hover:border-sunset-gold hover:text-sunset-gold'"
           >
             <span aria-hidden="true">{{ g.icon }}</span>
@@ -192,7 +172,7 @@ if (latestMonth.value) {
 
       <!-- ── חודשים נוספים ────────────────────────────────────────────── -->
       <section v-if="allMonths?.length" class="mt-10">
-        <h2 class="font-display text-xl font-bold text-milk-parchment">חודשים נוספים</h2>
+        <h2 class="font-display text-xl font-bold text-milk-parchment">חודשים קודמים</h2>
         <MonthPicker class="mt-4" :months="allMonths" :current-slug="latestMonth.slug" />
       </section>
     </template>
@@ -211,25 +191,6 @@ if (latestMonth.value) {
 </template>
 
 <style scoped>
-.editor-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.75rem;
-  padding: 1rem 1.25rem;
-  background: linear-gradient(135deg, rgba(232, 163, 61, 0.08), rgba(214, 69, 69, 0.05));
-  border: 1px solid rgba(232, 163, 61, 0.25);
-  border-radius: 0.75rem;
-  font-size: 0.9rem;
-  line-height: 1.7;
-  color: rgba(245, 240, 232, 0.9);
-}
-.editor-note-icon {
-  font-size: 1.1rem;
-  flex-shrink: 0;
-}
-.editor-note p {
-  margin: 0;
-}
 .coming-soon-stamp {
   display: inline-flex;
   align-items: center;

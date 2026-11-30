@@ -75,7 +75,10 @@
                 <span class="modal-score">{{ series.voteAverage?.toFixed(1) }}/10</span>
               </div>
 
+              <SeriesReading :text="reading" />
+
               <!-- Overview -->
+              <h3 class="mt-4 font-display text-base font-bold text-milk-parchment">תקציר</h3>
               <p class="modal-overview">{{ series.overview }}</p>
 
               <!-- Editor review -->
@@ -152,10 +155,13 @@ interface Series {
   seasons?: number
   trailerYoutubeId?: string | null
   editorReview?: string
+  tmdbId?: number
 }
 
 const props = defineProps<{ series: Series | null }>()
 const emit = defineEmits<{ close: [] }>()
+const { readingFor } = await useSeriesReadings()
+const reading = computed(() => readingFor(props.series?.tmdbId))
 
 const HASH = '#series'
 const route = useRoute()

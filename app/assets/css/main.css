@@ -97,6 +97,50 @@ a.link-quiet {
 .card-enter:nth-child(9)  { animation-delay: 0.48s; }
 .card-enter:nth-child(10) { animation-delay: 0.54s; }
 
+/* ─── Month essay — a reading column, not the full page width ───── */
+.month-guide {
+  max-width: 38rem;
+  margin-inline: auto;
+  padding-bottom: 0.5rem;
+}
+.month-guide p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.9;
+  color: var(--clr-text);
+}
+.month-guide p + p {
+  margin-top: 1.15rem;
+}
+.month-guide > p:first-of-type {
+  font-size: 1.25rem;
+  line-height: 1.75;
+}
+.month-guide h2 {
+  margin: 2.5rem 0 0.9rem;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--clr-text);
+}
+.month-guide h2::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 2px;
+  margin-bottom: 0.7rem;
+  background: var(--clr-gold);
+}
+@media (max-width: 640px) {
+  .month-guide > p:first-of-type {
+    font-size: 1.125rem;
+  }
+  .month-guide h2 {
+    font-size: 1.35rem;
+  }
+}
+
 /* ─── Focus ring — designed, not browser-default ─────────────────── */
 :focus-visible {
   outline: 2px solid var(--clr-gold);
