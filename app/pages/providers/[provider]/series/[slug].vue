@@ -40,6 +40,8 @@ const similar = computed(() =>
 
 const displayName = computed(() => series.value?.nameHe || series.value?.name || '')
 const indexable = computed(() => seriesIsIndexable(series.value))
+const { readingFor } = await useSeriesReadings()
+const reading = computed(() => readingFor(series.value?.tmdbId))
 
 useHead({
   title: `${displayName.value} — המלצה, טריילר ותקציר`,
@@ -113,15 +115,17 @@ useJsonLd(
       </span>
     </div>
 
-    <p class="mt-4 text-base leading-relaxed text-milk-parchment">{{ series.overview }}</p>
+    <SeriesReading :text="reading" />
 
-    <section v-if="series.seasons" class="mt-6">
-      <h2 class="font-display text-lg font-bold text-milk-parchment">לפני שמתחילים</h2>
-      <p class="mt-2 text-base leading-relaxed text-milk-parchment">
-        <template v-if="series.seasons === 1">יש כאן עונה אחת, בלי ארכיון ארוך.</template>
-        <template v-else>יש כאן {{ series.seasons }} עונות. שווה לתת לזה שני פרקים לפני שמחליטים אם להמשיך.</template>
-      </p>
+    <section class="mt-6">
+      <h2 class="font-display text-lg font-bold text-milk-parchment">תקציר</h2>
+      <p class="mt-2 text-base leading-relaxed text-milk-parchment">{{ series.overview }}</p>
     </section>
+
+    <p v-if="series.seasons" class="mt-4 text-sm leading-relaxed text-mist-grey">
+      <template v-if="series.seasons === 1">עונה אחת. אפשר לדעת מראש שזה לא פרויקט של חודש.</template>
+      <template v-else>{{ series.seasons }} עונות. שווה שני פרקים לפני שמחליטים אם להמשיך.</template>
+    </p>
 
     <div v-if="series.editorReview" class="editor-review">
       <div class="editor-review-header">
@@ -152,6 +156,7 @@ useJsonLd(
           :genres="item.genres"
           :trailer-youtube-id="item.trailerYoutubeId"
           :editor-review="item.editorReview"
+          :tmdb-id="item.tmdbId"
           @open-modal="open(item)"
         />
       </div>

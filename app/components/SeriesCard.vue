@@ -66,13 +66,19 @@
         <span v-for="g in (genres || []).slice(0, 2)" :key="g" class="genre-tag">{{ g }}</span>
       </div>
 
-      <!-- Overview snippet -->
-      <p class="card-overview">{{ overview }}</p>
+      <p v-if="editorReview" class="card-review">{{ editorReview }}</p>
 
       <!-- Footer CTA -->
       <div class="card-footer">
+        <NuxtLink
+          v-if="tmdbId && showOverview"
+          class="card-guide"
+          :to="`/providers/netflix/series/${slugify(name, tmdbId)}`"
+        >
+          {{ $t('series.readGuide') }}
+        </NuxtLink>
         <button type="button" class="card-open" @click="$emit('openModal')">
-          {{ $t('series.moreDetails') }}
+          {{ trailerYoutubeId ? $t('series.openTrailer') : $t('series.moreDetails') }}
         </button>
       </div>
     </div>
@@ -90,6 +96,7 @@ const props = defineProps<{
   genres?: string[]
   trailerYoutubeId?: string | null
   editorReview?: string
+  tmdbId?: number
   isNew?: boolean
   badge?: string
 }>()
@@ -99,6 +106,11 @@ defineEmits<{ openModal: [] }>()
 // EXPERIMENTAL: flip to false to revert the poster-overlay rank numeral
 // to the plain poster (see template + .poster-rank-art below).
 const SHOW_POSTER_RANK_ART = true
+const PLACEHOLDER_OVERVIEW = 'תקציר יתעדכן בקרוב.'
+const showOverview = computed(() => {
+  const text = props.overview?.trim() || ''
+  return text.length > 0 && text !== PLACEHOLDER_OVERVIEW
+})
 
 const medalClass = computed(() => {
   if (props.rank === 1) return 'medal-gold'
@@ -375,33 +387,52 @@ function starClass(i: number) {
 }
 
 /* Overview */
-.card-overview {
+.card-review {
   font-size: 0.8rem;
   line-height: 1.55;
-  color: rgba(255,255,255,0.55);
-  margin: 0;
+  color: rgba(242, 238, 228, 0.9);
+  margin: 0.45rem 0 0;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
-
-/* Footer */
-.card-footer {
-  margin-top: auto;
-  padding-top: 0.5rem;
+.card-guide,
+.card-open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+.card-guide {
+  position: relative;
+  z-index: 7;
+  border: 1px solid #E8A33D;
+  background: #E8A33D;
+  color: #14131C;
+}
+.card-guide:hover {
+  background: #f0c579;
+  border-color: #f0c579;
+  color: #14131C;
 }
 .card-open {
   margin: 0;
-  padding: 0;
-  border: 0;
-  background: none;
-  font-size: 0.72rem;
-  color: #e89590;
-  font-weight: 600;
-  font-family: monospace;
-  cursor: pointer;
-  text-align: inherit;
+  border: 1px solid rgba(232, 163, 61, 0.7);
+  background: transparent;
+  color: #F2EEE4;
+}
+.card-open:hover {
+  border-color: #E8A33D;
+  color: #E8A33D;
 }
 .card-open::after {
   content: "";
@@ -409,12 +440,22 @@ function starClass(i: number) {
   inset: 0;
   z-index: 6;
 }
+
+/* Footer */
+.card-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: auto;
+  padding-top: 0.85rem;
+}
+.series-card:focus-within {
+  outline: 2px solid #E8A33D;
+  outline-offset: 3px;
+}
 .card-open:focus {
   outline: none;
-}
-.series-card:hover .card-open,
-.series-card:focus-within .card-open {
-  color: #E63C28;
 }
 
 /* Entrance animation */

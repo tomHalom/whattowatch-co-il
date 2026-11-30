@@ -38,6 +38,22 @@ function hebrewDate(iso?: string) {
   return month ? `${Number(d)} ב${month} ${y}` : iso
 }
 
+const { data: shelfMonths } = await useAsyncData('shelf-month-index', () =>
+  queryCollection('netflixMonthly').all(),
+)
+const monthlyNameById = computed(() => {
+  const names = new Map<number, string>()
+  for (const month of shelfMonths.value ?? []) {
+    for (const series of month.series) names.set(series.tmdbId, series.name)
+  }
+  return names
+})
+function guideId(item: { tmdbId: number; name: string }) {
+  const monthlyName = monthlyNameById.value.get(item.tmdbId)
+  if (!monthlyName) return undefined
+  return slugify(monthlyName, item.tmdbId) === slugify(item.name, item.tmdbId) ? item.tmdbId : undefined
+}
+
 const series = computed(() => shelf.value?.series ?? [])
 const when = computed(() => (shelf.value ? `${shelf.value.monthLabel} ${shelf.value.year}` : ''))
 const span = computed(() => {
@@ -49,13 +65,15 @@ const span = computed(() => {
 const intro = computed(() => {
   if (props.slug === 'new') {
     return [
-      `סדרות שהפרק הראשון שלהן עלה בין ${span.value || 'תחילת החודש להיום'}. לא עונה נוספת של סדרה שכבר ראיתם, אלא כותר שמתחיל עכשיו.`,
-      'הרשימה מתעדכנת בתחילת כל חודש, יחד עם המדריך. לכל כרטיס יש תקציר, טריילר ומשפט של הצוות.',
+      `סדרות שהפרק הראשון שלהן עלה בין ${span.value || 'תחילת החודש להיום'}. לא עונה נוספת של סדרה שכבר ראיתם, אלא כותר שמתחיל עכשיו. אם חיפשתם המשך, הוא בעמוד עונות חדשות.`,
+      'עשר הסדרות המומלצות של החודש הן בחירה. העמוד הזה הוא מדף: מה עלה, לא מה הכי שווה. לכל כרטיס יש תקציר, טריילר ומשפט, כדי שאפשר יהיה להחליט בלי לפתוח עשרה עמודים בנטפליקס.',
+      'כותר חדש עם עונה אחת הוא התחייבות קצרה. כותר חדש שכבר מסומן בכמה עונות עלה עם ארכיון, וזה ערב אחר. המספר על הכרטיס אומר איזה משניהם אתם פותחים.',
     ]
   }
   return [
-    `סדרות שכבר הכרתם, ועונה חדשה שלהן עלתה בין ${span.value || 'תחילת החודש להיום'}. מספר העונה כתוב על הכרטיס.`,
-    'סדרה שממשיכה לשדר פרק כל שבוע, בלי שעונה חדשה עלתה, לא נכנסת. הרשימה מתעדכנת בתחילת כל חודש.',
+    `סדרות שכבר הכרתם, ועונה חדשה שלהן עלתה בין ${span.value || 'תחילת החודש להיום'}. מספר העונה כתוב על הכרטיס. אם לא ראיתם את הקודמות, זה לא המקום להתחיל: חסרה לכם העונה שלפני.`,
+    'סדרה שממשיכה לשדר פרק כל שבוע, בלי שעונה חדשה עלתה, לא נכנסת. גם סדרה חדשה לגמרי לא נכנסת לכאן. הרשימה מתעדכנת בתחילת כל חודש, יחד עם המדריך.',
+    'לפני שחוזרים לסדרה אחרי הפסקה, קראו את המשפט על הכרטיס. הוא אומר אם העונה החדשה שווה את החזרה, או רק שהיא עלתה. עלייה למדף לבדה היא לא המלצה.',
   ]
 })
 
@@ -180,6 +198,7 @@ const watermarkUrl = computed(() => {
           :genres="item.genres"
           :trailer-youtube-id="item.trailerYoutubeId"
           :editor-review="item.editorReview"
+          :tmdb-id="guideId(item)"
           :badge="slug === 'new' ? 'חדש' : (item.newSeasonNumber ? `עונה ${item.newSeasonNumber}` : undefined)"
           @open-modal="open(item)"
         />

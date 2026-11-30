@@ -13,7 +13,7 @@ const genres = [
   { slug: 'kids',        label: 'ילדים' },
   { slug: 'anime',       label: 'אנימה' },
   { slug: 'israeli',     label: '🇮🇱 ישראלי' },
-  { slug: 'halloween',   label: '🎃 האלווין' },
+  { slug: 'christmas',   label: '🎄 חג המולד' },
 ]
 </script>
 
@@ -64,7 +64,7 @@ const genres = [
             class="text-mist-grey hover:text-sunset-gold transition-colors"
             active-class="text-sunset-gold"
           >
-            ארכיון נטפליקס
+            {{ $t('nav.netflixArchive') }}
           </NuxtLink>
           <NuxtLink
             to="/providers/netflix"
@@ -80,14 +80,14 @@ const genres = [
               ז'אנרים <span class="text-xs opacity-60">▾</span>
             </button>
             <div
-              class="absolute left-0 top-full mt-2 w-40 rounded-lg border border-charcoal-line bg-charcoal-deep shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 z-50"
+              class="absolute end-0 top-full mt-2 w-40 rounded-lg border border-charcoal-line bg-charcoal-deep shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 z-50"
             >
               <NuxtLink
                 v-for="g in genres"
                 :key="g.slug"
                 :to="`/netflix/genre/${g.slug}`"
                 class="block px-4 py-2 text-sm hover:text-sunset-gold hover:bg-charcoal-line/40 first:rounded-t-lg last:rounded-b-lg transition-colors"
-                :class="g.slug === 'halloween' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
+                :class="g.slug === 'christmas' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
               >
                 {{ g.label }}
               </NuxtLink>
@@ -107,7 +107,7 @@ const genres = [
 
       <!-- Mobile menu -->
       <div v-if="mobileMenuOpen" class="md:hidden border-t border-charcoal-line px-4 py-3 space-y-2">
-        <NuxtLink to="/netflix" class="block text-sm text-mist-grey py-1" @click="mobileMenuOpen = false">ארכיון נטפליקס</NuxtLink>
+        <NuxtLink to="/netflix" class="block text-sm text-mist-grey py-1" @click="mobileMenuOpen = false">{{ $t('nav.netflixArchive') }}</NuxtLink>
         <NuxtLink to="/providers/netflix" class="block text-sm text-mist-grey py-1" @click="mobileMenuOpen = false">נטפליקס</NuxtLink>
         <div class="border-t border-charcoal-line pt-2">
           <p class="text-xs text-mist-grey mb-1">ז'אנרים</p>
@@ -117,7 +117,7 @@ const genres = [
               :key="g.slug"
               :to="`/netflix/genre/${g.slug}`"
               class="rounded-full bg-charcoal-line px-3 py-1 text-xs"
-              :class="g.slug === 'halloween' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
+              :class="g.slug === 'christmas' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
               @click="mobileMenuOpen = false"
             >
               {{ g.label }}
@@ -137,25 +137,19 @@ const genres = [
         <div class="grid gap-6 sm:grid-cols-3">
           <div>
             <p class="font-display font-bold text-milk-parchment mb-2">{{ pub.siteName }}</p>
-            <p class="text-xs leading-relaxed">המדריך החודשי לסדרות הכי מומלצות בנטפליקס — נבחר בקפידה על ידי הצוות בכל חודש.</p>
+            <p class="text-xs leading-relaxed">עשר סדרות בנטפליקס, בכל תחילת חודש.</p>
           </div>
           <div>
-            <p class="font-semibold text-milk-parchment/80 mb-2 text-xs uppercase tracking-wider">ז'אנרים</p>
-            <div class="flex flex-wrap gap-x-3 gap-y-2">
-              <NuxtLink
-                v-for="g in genres"
-                :key="g.slug"
-                :to="`/netflix/genre/${g.slug}`"
-                class="link-quiet inline-flex min-h-6 items-center py-1 text-xs"
-                :class="g.slug === 'halloween' ? 'font-bold text-milk-parchment' : ''"
-              >{{ g.label }}</NuxtLink>
-            </div>
-          </div>
-          <div>
-            <p class="font-semibold text-milk-parchment/80 mb-2 text-xs uppercase tracking-wider">מידע</p>
+            <p class="font-semibold text-milk-parchment/80 mb-2 text-xs uppercase tracking-wider">מדפים</p>
             <div class="flex flex-col gap-2">
               <NuxtLink to="/netflix/new" class="link-quiet inline-flex min-h-6 items-center text-xs">חדש על המדף</NuxtLink>
               <NuxtLink to="/netflix/new-seasons" class="link-quiet inline-flex min-h-6 items-center text-xs">עונות חדשות</NuxtLink>
+              <NuxtLink to="/netflix" class="link-quiet inline-flex min-h-6 items-center text-xs">{{ $t('nav.netflixArchive') }}</NuxtLink>
+            </div>
+          </div>
+          <div>
+            <p class="font-semibold text-milk-parchment/80 mb-2 text-xs uppercase tracking-wider">האתר</p>
+            <div class="flex flex-col gap-2">
               <NuxtLink to="/about" class="link-quiet inline-flex min-h-6 items-center text-xs">{{ $t('footer.about') }}</NuxtLink>
               <NuxtLink to="/privacy" class="link-quiet inline-flex min-h-6 items-center text-xs">{{ $t('footer.privacy') }}</NuxtLink>
               <NuxtLink to="/terms" class="link-quiet inline-flex min-h-6 items-center text-xs">{{ $t('footer.terms') }}</NuxtLink>

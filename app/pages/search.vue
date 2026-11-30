@@ -64,6 +64,7 @@ useHead({
         :genres="item.genres"
         :trailer-youtube-id="item.trailerYoutubeId"
         :editor-review="item.editorReview"
+        :tmdb-id="item.tmdbId"
         @open-modal="open(item)"
       />
     </div>

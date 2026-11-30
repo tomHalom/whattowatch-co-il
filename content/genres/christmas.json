@@ -1,0 +1,180 @@
+{
+  "slug": "christmas",
+  "series": [
+    {
+      "rank": 1,
+      "tmdbId": 111625,
+      "name": "Dash & Lily",
+      "nameHe": "דאש ולילי",
+      "overview": "הפכים משלימים? דאש הציני ולילי האופטימית מחליפים הודעות ואתגרים במחברת אדומה שהם משאירים זה לזו בנקודות שונות ברחבי ניו יורק בתקופת חג המולד.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/eqBW1sqUxtOf1arBUAWNPJP5msD.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/vCQpZH516gnrWE8R4lPS7fp5Dkr.jpg",
+      "voteAverage": 7.8,
+      "genres": [
+        "קומדיה",
+        "דרמה"
+      ],
+      "firstAirDate": "2020-11-10",
+      "seasons": 1,
+      "trailerYoutubeId": "244pC49kX3Q",
+      "editorReview": "דאש ולילי — נשארנו ערים עד שלוש בגלל הגשם והניו יורק הזו. הפה שלנו נפער לגמרי מול המסך, בדיוק כמו שצריך כשנותנים את הלב למישהו מיוחד."
+    },
+    {
+      "rank": 2,
+      "tmdbId": 95612,
+      "name": "Hjem til jul",
+      "nameHe": "חבר לחג",
+      "overview": "יוהאנה בת ה-30 ומשהו מנווטת בין רומנטיקה לדרמות משפחתיות בעונת החגים ומאזנת בין אקסים לקשרים חדשים בחיפוש אחרי חיבור אמיתי.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/dBfIVLWMd58qEXoZ0pjXn8IHLW9.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/yhzrN644c0ax3CrZnfzkQWD4aVX.jpg",
+      "voteAverage": 7.4,
+      "genres": [
+        "דרמה",
+        "קומדיה"
+      ],
+      "firstAirDate": "2019-12-05",
+      "seasons": 3,
+      "trailerYoutubeId": "_U2m1x5pmKM",
+      "editorReview": "חבר לחג — לא ממהרת לשום מקום, ודווקא זו הסיבה שקשה לעזוב אותה."
+    },
+    {
+      "rank": 3,
+      "tmdbId": 114649,
+      "name": "How to Ruin Christmas",
+      "nameHe": "איך להרוס את חג המולד",
+      "overview": "תומי, הבת שחזרה הביתה, מנסה לתקן את מה שהרסה בחתונת חג המולד המושלמת של אחותה.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/shXZvITyeSbiH55UaUyp3ZMCBNp.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/tAoNvqyLNaCAJEctKNdTAX3GQUI.jpg",
+      "voteAverage": 8.4,
+      "genres": [
+        "קומדיה",
+        "דרמה"
+      ],
+      "firstAirDate": "2020-12-16",
+      "seasons": 3,
+      "trailerYoutubeId": "qAogGAv1TgE",
+      "editorReview": "איך להרוס את חג המולד — תומי חוזרת הביתה ומוציאה לחתונה של אחותה את החג. נשארנו בשביל הבלגן."
+    },
+    {
+      "rank": 4,
+      "tmdbId": 135799,
+      "name": "Christmas Flow",
+      "nameHe": "כריסמס פלואו",
+      "overview": "רומן חג לא צפוי בין ראפר מפורסם לעיתונאית עקשנית, ושניהם לא בטוחים שזה יכול לעבוד.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/n35vysDI3z4wsHSpElErNXKsAMX.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/w12daIYCQnZJqCr9Eyha8QE6nUm.jpg",
+      "voteAverage": 6.4,
+      "genres": [
+        "קומדיה"
+      ],
+      "firstAirDate": "2021-11-17",
+      "seasons": 1,
+      "trailerYoutubeId": "OlzdkZ3aVUk",
+      "editorReview": "כריסמס פלואו — ראפר ועיתונאית נתקעים יחד בגלל החג. קצר, קליל, ומספיק לערב אחד."
+    },
+    {
+      "rank": 5,
+      "tmdbId": 88324,
+      "name": "Virgin River",
+      "nameHe": "וירג'ין ריבר",
+      "overview": "סדרת דרמה רומנטית של נטפליקס עם אלכסנדרה ברקנרידג' (\"החיים עצמם\"), מרטין הנדרסון (\"האנטומיה של גריי\") וטים מת'יסון (\"חשיפה לדרום\"), המבוססת על סדרת הספרים הפופולרית של רובין קאר.\n\nאחות מומחית שמחפשת התחלה חדשה עוברת מלוס אנג'לס לעיירה נידחת בצפון קליפורניה, ומופתעת ממה (וממי) שהיא מוצאת שם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/oHEqfmSWR4Ex4V4AJyUn8HGHHnt.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/m1nuMHBCiNy6pMGzRAdH5frNesN.jpg",
+      "voteAverage": 8,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2019-12-06",
+      "seasons": 7,
+      "trailerYoutubeId": "DMNjH5MlQXc",
+      "editorReview": "וירג'ין ריבר — נשארנו ערים עד שלוש בבוקר ונשאבנו לתוך עיירה קטנה וירוקה, בדיוק כמו שחיפשנו ללילה לבן. זה קסום ומרגיע בדיוק במידה, וידענו שזה הולך להיות הבילוי המושלם לחורף."
+    },
+    {
+      "rank": 6,
+      "tmdbId": 82596,
+      "name": "Emily in Paris",
+      "nameHe": "אמילי בפריז",
+      "overview": "תשוקות חדשות. אופנה חדשה. אמילי חדשה? אשפית שיווק אמיצה מארה\"ב מתקבלת לעבודת חלומותיה בפריז – ופורשת כנפיים בחיים ובאהבה.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/hV9X5W0xdJCV7Rwp7o7Wql2pFqg.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "voteAverage": 7.5,
+      "genres": [
+        "דרמה",
+        "קומדיה"
+      ],
+      "firstAirDate": "2020-10-02",
+      "seasons": 5,
+      "trailerYoutubeId": "lptctjAT-Mk",
+      "editorReview": "אמילי בפריז — נשארנו ערים עד שלוש בגלל המהפכים הרומנטיים והשחקנית הראשית שמוצאת את מקומה. איזו חוויה מרעננת."
+    },
+    {
+      "rank": 7,
+      "tmdbId": 68799,
+      "name": "Gilmore Girls: A Year in the Life",
+      "nameHe": "בנות גילמור: שנה בחייהן",
+      "overview": "כמעט עשור לאחר סיום הסדרה המקורית, סדרת ההמשך עוקבת אחר העונות המתחלפות בחייהן של לורליי, רורי ואמילי גילמור .",
+      "posterPath": "https://image.tmdb.org/t/p/w342/7YU4kUuy0mdyIdI1PJ83ZfbSNH2.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/knjULBItjSimvRqgvSi23qcXiq1.jpg",
+      "voteAverage": 7.3,
+      "genres": [
+        "דרמה",
+        "קומדיה"
+      ],
+      "firstAirDate": "2016-11-25",
+      "seasons": 1,
+      "trailerYoutubeId": null,
+      "editorReview": "בנות גילמור: שנה בחייהן — נשארנו ערים עד שלוש בגלל הגעגוע לריצ'רד, וצחקנו כמו פעם למשמע הדיבור המהיר. למרות שהקצב הרגיש קצת שונה, הפה שלנו נפער אל מול העומק הרגשי החדש של הדמויות המוכרות."
+    },
+    {
+      "rank": 8,
+      "tmdbId": 102904,
+      "name": "Sweet Magnolias",
+      "nameHe": "מגנוליות מופלאות",
+      "overview": "החברות הטובות מאדי, הלן ודיינה סו תומכות זו בזו ומתמודדות עם מערכות יחסים, בני משפחה וקריירה בעיירה הדרומית הקטנה סרנטי.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/sz5byTJsZPDicXmSIoLmGyQYweF.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/wt60Q4doM2vrubiCsutwaeWncLL.jpg",
+      "voteAverage": 7.7,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2020-05-19",
+      "seasons": 5,
+      "trailerYoutubeId": "TEgrH93KLgY",
+      "editorReview": "מגנוליות מופלאות — מהסוג שממשיכה איתך גם למחרת בבוקר, בין כוס קפה לכוס קפה."
+    },
+    {
+      "rank": 9,
+      "tmdbId": 91239,
+      "name": "Bridgerton",
+      "nameHe": "ברידג'רטון",
+      "overview": "שמיניית בני ברידג'רטון המלוכדת מחפשת אהבה ואושר בחברה הגבוהה של לונדון.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/75nzsvJ6hpJeT9GRcr0zt0qLTH5.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg",
+      "voteAverage": 8,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2020-12-25",
+      "seasons": 4,
+      "trailerYoutubeId": "gpv7ayf_tyE",
+      "editorReview": "ברידג'רטון — השארנו לילה לבן בשלוש לפנות בוקר והפה שלנו נפערו מול הטוויסט המפתיע על זהותה של ליידי וויסלדאון. הקאסט המגוון, המוזיקה המודרנית והופעות המשחק המופתיות השאירו אותנו בשיא ההתלהבות."
+    },
+    {
+      "rank": 10,
+      "tmdbId": 124834,
+      "name": "Heartstopper",
+      "nameHe": "עוצר נשימה",
+      "overview": "סדרת התבגרות על צ'ארלי וניק, שני נערים שמחפשים את דרכם בבית הספר, מתנסים באהבות ראשונות, ומגלים שהקשר הבלתי צפוי ביניהם עשוי להיות יותר מסתם חברות.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/dQc0QbDiHjGmWxTfKtBgYtS4bj5.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+      "voteAverage": 8.6,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2022-04-22",
+      "seasons": 3,
+      "trailerYoutubeId": "FrK4xPy4ahg",
+      "editorReview": "עוצר נשימה — השעה שלוש בלילה והפה שלנו נפער מול המסך. לילה לבן בשביל קסם כזה, ונמסנו מכל רגע."
+    }
+  ]
+}
