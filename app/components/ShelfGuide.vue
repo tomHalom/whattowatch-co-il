@@ -38,6 +38,22 @@ function hebrewDate(iso?: string) {
   return month ? `${Number(d)} ב${month} ${y}` : iso
 }
 
+const { data: shelfMonths } = await useAsyncData('shelf-month-index', () =>
+  queryCollection('netflixMonthly').all(),
+)
+const monthlyNameById = computed(() => {
+  const names = new Map<number, string>()
+  for (const month of shelfMonths.value ?? []) {
+    for (const series of month.series) names.set(series.tmdbId, series.name)
+  }
+  return names
+})
+function guideId(item: { tmdbId: number; name: string }) {
+  const monthlyName = monthlyNameById.value.get(item.tmdbId)
+  if (!monthlyName) return undefined
+  return slugify(monthlyName, item.tmdbId) === slugify(item.name, item.tmdbId) ? item.tmdbId : undefined
+}
+
 const series = computed(() => shelf.value?.series ?? [])
 const when = computed(() => (shelf.value ? `${shelf.value.monthLabel} ${shelf.value.year}` : ''))
 const span = computed(() => {
@@ -182,7 +198,7 @@ const watermarkUrl = computed(() => {
           :genres="item.genres"
           :trailer-youtube-id="item.trailerYoutubeId"
           :editor-review="item.editorReview"
-          :tmdb-id="item.tmdbId"
+          :tmdb-id="guideId(item)"
           :badge="slug === 'new' ? 'חדש' : (item.newSeasonNumber ? `עונה ${item.newSeasonNumber}` : undefined)"
           @open-modal="open(item)"
         />

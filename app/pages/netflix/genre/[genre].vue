@@ -134,7 +134,19 @@ const series = computed(() => showcase.value?.series ?? [])
 const { data: allMonths } = await useAsyncData('genre-all-months-index', () =>
   queryCollection('netflixMonthly').all(),
 )
-const validTmdbIds = computed(() => new Set((allMonths.value ?? []).flatMap((m) => m.series.map((s) => s.tmdbId))))
+const monthlyNameById = computed(() => {
+  const names = new Map<number, string>()
+  for (const month of allMonths.value ?? []) {
+    for (const series of month.series) names.set(series.tmdbId, series.name)
+  }
+  return names
+})
+const validTmdbIds = computed(() => new Set(monthlyNameById.value.keys()))
+function guideId(item: { tmdbId: number; name: string }) {
+  const monthlyName = monthlyNameById.value.get(item.tmdbId)
+  if (!monthlyName) return undefined
+  return slugify(monthlyName, item.tmdbId) === slugify(item.name, item.tmdbId) ? item.tmdbId : undefined
+}
 
 const pageTitle = computed(() => {
   if (genre === 'israeli') return 'סדרות ישראליות בנטפליקס'
@@ -320,7 +332,7 @@ const watermarkUrl = computed(() => {
           :genres="item.genres"
           :trailer-youtube-id="item.trailerYoutubeId"
           :editor-review="item.editorReview"
-          :tmdb-id="item.tmdbId"
+          :tmdb-id="guideId(item)"
           @open-modal="open(item)"
         />
       </div>
