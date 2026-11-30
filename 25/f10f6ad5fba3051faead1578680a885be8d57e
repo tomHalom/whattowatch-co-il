@@ -1,0 +1,24 @@
+app/pages/netflix/genre/[genre].vue
+  s_bba06839e954c8::t_0505481c3d7d0c 137-143,145-149
+  s_bba06839e954c8::t_5c6083d6531c11 335
+  s_bba06839e954c8::t_cbc52e8cb5a098 144
+app/components/ShelfGuide.vue
+  s_bba06839e954c8::t_6fbd5812e33736 201
+  s_bba06839e954c8::t_38d5f176185354 41-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "25f10f6ad5fba3051faead1578680a885be8d57e",
+  "prompts": {},
+  "sessions": {
+    "s_bba06839e954c8": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "786dba6d-e56a-4a0e-9d76-2b80bc26a5cc",
+        "model": "grok-4.7"
+      },
+      "human_author": "toms <toms@spiralsolutions.com>"
+    }
+  }
+}
