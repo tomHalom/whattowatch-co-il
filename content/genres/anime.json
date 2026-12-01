@@ -18,7 +18,7 @@
       "firstAirDate": "2012-10-06",
       "seasons": 6,
       "trailerYoutubeId": "fOvrr5izejw",
-      "editorReview": "ההרפתקה המוזרה של ג'וג'ו — ישבנו מול זה יותר מדי לילות. יריבות של אצילים, מסכת אבן, ונכד שממשיך מאה שנה אחר כך: אף סדרה לא נראית ככה, ובדיוק בשביל זה היא בראש."
+      "editorReview": "ההרפתקה המוזרה של ג'וג'ו — הומור לכל הגילאים בלי שאף רגע מרגיש מיותר."
     },
     {
       "rank": 2,
@@ -36,7 +36,7 @@
       "firstAirDate": "2009-10-07",
       "seasons": 3,
       "trailerYoutubeId": "_gJR6gfRYEQ",
-      "editorReview": "ממני אליך — סאוואקו, שמפחידה את הכיתה בלי להתכוון, מתיידדת עם הבן הפופולרי. שקט, עדין, ונשאר."
+      "editorReview": "ממני אליך — קסם שעובד גם למי שחושב שאנימציה זו רק לילדים."
     },
     {
       "rank": 3,
@@ -56,49 +56,67 @@
       "firstAirDate": "2019-10-10",
       "seasons": 3,
       "trailerYoutubeId": "TArSVUJ9XsU",
-      "editorReview": "חייתיים — רצח בבית ספר של בעלי חיים, וזאב עדין שהדחף מתעורר בו. העולם הזה לא דומה לכלום. נשארנו בפה פעור."
+      "editorReview": "חייתיים — הפה שלנו נשאר פעור בלילה לבן מול זוטופיה למבוגרים שמתחילה כרומן והופכת למותחן. זה יצירת מופת שאי אפשר להפסיק לראות."
     },
     {
       "rank": 4,
-      "tmdbId": 94404,
-      "name": "ドロヘドロ",
-      "nameHe": "דורוהדורו",
-      "overview": "קיימן סובל מאובדן זיכרון ומבקש להסיר מעליו את קללת ראש הלטאה. בעזרת חברתו ניקאידו, הוא יוצא להרוג את המכשף שהטיל את הקללה – וברחובות \"הבור\" זה אִיום גדול.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/mmpGV6laOLyNeo21aOFM9oB9HYw.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/sASxGVO6wioRG6jNM2LHOjBAgWu.jpg",
-      "voteAverage": 8.3,
+      "tmdbId": 129600,
+      "name": "範馬刃牙",
+      "nameHe": "‏באקי הנמה",
+      "overview": "העלילה ממשיכה ממקום בו הסדרה \"באקי\" הפסיקה, ‏כדי לרכוש את היכולת לגבור על אביו החזק, באקי נכנס לכלא של אריזונה כדי להתמודד מול אסיר ידוע לשמצה שידוע בשם \"מר חסר מעצורים\".",
+      "posterPath": "https://image.tmdb.org/t/p/w342/qjfAG3NAOK2wPLMqz1Z81SBTJfB.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/7Scw0BdXGWzbDY3tDjKu8WervN2.jpg",
+      "voteAverage": 8.1,
       "genres": [
         "אנימציה",
         "אקשן והרפתקאות",
-        "קומדיה",
         "מדע בדיוני ופנטזיה"
       ],
-      "firstAirDate": "2020-01-13",
+      "firstAirDate": "2021-09-30",
       "seasons": 2,
-      "trailerYoutubeId": "ZB1ACrzVDRM",
-      "editorReview": "דורוהדורו — ראש של לטאה, קללה, ומכשף שצריך למות ברחובות הבור. משוגע לגמרי, ובדיוק בשביל זה לא זזנו."
+      "trailerYoutubeId": "SDOdIjgevrk",
+      "editorReview": "‏באקי הנמה — מהסוג שצופים בו \"בשביל הילדים\" ונשארים בשביל עצמכם."
     },
     {
       "rank": 5,
-      "tmdbId": 114868,
-      "name": "終末のワルキューレ",
-      "nameHe": "יומני ראגנארוק",
-      "overview": "לפני שהם משמידים את האנושות, האלים נותנים לבני האדם סיכוי אחרון להוכיח שהם ראויים להינצל. הקרבות של ראגנארוק יוצאים לדרך!",
-      "posterPath": "https://image.tmdb.org/t/p/w342/ij0su26jQqSygtUzgMtD2THxMBs.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/6pSkqecoNsxSA467Z28uhVDrjXo.jpg",
-      "voteAverage": 8.4,
+      "tmdbId": 284445,
+      "name": "タコピーの原罪",
+      "nameHe": "החטא הקדמון של טקופי",
+      "overview": "חייזר שמח בשם טאקופי נוחת על כדור הארץ עם משימה אחת: להפיץ אושר! כשהוא פוגש את שיזוקה, תלמידת כיתה ד' בודדה, הוא נשבע להחזיר לה את החיוך בעזרת גאדג'טים קסומים. אך כשמתגלה לו הכאב בחייה, טאקופי לומד שאושר אמיתי דורש יותר מסתם גאדג'טים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/aIZldplw1isQQSjaLS0o3SEob9H.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/6omimfVty4JD3LXzI5LHEGhXjwn.jpg",
+      "voteAverage": 8.8,
       "genres": [
-        "אקשן והרפתקאות",
         "אנימציה",
+        "דרמה",
         "מדע בדיוני ופנטזיה"
       ],
-      "firstAirDate": "2021-06-17",
-      "seasons": 3,
-      "trailerYoutubeId": "epbjLd6dqDY",
-      "editorReview": "יומני ראגנארוק — האלים נותנים לאנושות קרבות אחרונים לפני שהם מוחקים אותה. הרעיון לבד שווה לילה."
+      "firstAirDate": "2025-06-28",
+      "seasons": 1,
+      "trailerYoutubeId": "j7dxZjwIhu0",
+      "editorReview": "החטא הקדמון של טקופי — האנימציה כאן עושה דברים שצילום רגיל פשוט לא יכול."
     },
     {
       "rank": 6,
+      "tmdbId": 156898,
+      "name": "BASTARD!! －暗黒の破壊神－",
+      "nameHe": "בסטרד!! הבי מטאל, פנטזיה אפלה",
+      "overview": "כוחות מרושעים מאיימים להקים לתחייה את אנתרסקס, אלת ההרס, וממלכת מטא-ליקאנה פונה למכשף אפל והפכפך לעזרה.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/rqRCaeAkjvkxkM2yDpSlzGM1rxw.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/3KoMq6ll73zwb3ZiY04DmgAozDl.jpg",
+      "voteAverage": 7.5,
+      "genres": [
+        "אנימציה",
+        "אקשן והרפתקאות",
+        "מדע בדיוני ופנטזיה"
+      ],
+      "firstAirDate": "2022-06-30",
+      "seasons": 2,
+      "trailerYoutubeId": "_Iqc-dG8peA",
+      "editorReview": "בסטרד!! הבי מטאל, פנטזיה אפלה — מהסוג שצופים בו \"בשביל הילדים\" ונשארים בשביל עצמכם."
+    },
+    {
+      "rank": 7,
       "tmdbId": 80623,
       "name": "バキ",
       "nameHe": "באקי",
@@ -115,29 +133,30 @@
       "firstAirDate": "2018-06-26",
       "seasons": 2,
       "trailerYoutubeId": "1fSp8NJEw34",
-      "editorReview": "באקי — באקי רוצה להתעלות על אביו, הלוחם החזק בעולם. באנו לאגרופים. לא לחידה."
-    },
-    {
-      "rank": 7,
-      "tmdbId": 129600,
-      "name": "範馬刃牙",
-      "nameHe": "‏באקי הנמה",
-      "overview": "העלילה ממשיכה ממקום בו הסדרה \"באקי\" הפסיקה, ‏כדי לרכוש את היכולת לגבור על אביו החזק, באקי נכנס לכלא של אריזונה כדי להתמודד מול אסיר ידוע לשמצה שידוע בשם \"מר חסר מעצורים\".",
-      "posterPath": "https://image.tmdb.org/t/p/w342/qjfAG3NAOK2wPLMqz1Z81SBTJfB.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/7Scw0BdXGWzbDY3tDjKu8WervN2.jpg",
-      "voteAverage": 8.1,
-      "genres": [
-        "אנימציה",
-        "אקשן והרפתקאות",
-        "מדע בדיוני ופנטזיה"
-      ],
-      "firstAirDate": "2021-09-30",
-      "seasons": 2,
-      "trailerYoutubeId": "SDOdIjgevrk",
-      "editorReview": "‏באקי הנמה — באקי נכנס לכלא באריזונה כדי להתחזק מול האב. עוד זירה, אותו רעב. נשארנו לקרב, לא להפתעה."
+      "editorReview": "באקי — האנימציה כאן עושה דברים שצילום רגיל פשוט לא יכול."
     },
     {
       "rank": 8,
+      "tmdbId": 94404,
+      "name": "ドロヘドロ",
+      "nameHe": "דורוהדורו",
+      "overview": "קיימן סובל מאובדן זיכרון ומבקש להסיר מעליו את קללת ראש הלטאה. בעזרת חברתו ניקאידו, הוא יוצא להרוג את המכשף שהטיל את הקללה – וברחובות \"הבור\" זה אִיום גדול.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/mmpGV6laOLyNeo21aOFM9oB9HYw.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/sASxGVO6wioRG6jNM2LHOjBAgWu.jpg",
+      "voteAverage": 8.3,
+      "genres": [
+        "אנימציה",
+        "אקשן והרפתקאות",
+        "קומדיה",
+        "מדע בדיוני ופנטזיה"
+      ],
+      "firstAirDate": "2020-01-13",
+      "seasons": 2,
+      "trailerYoutubeId": "ZB1ACrzVDRM",
+      "editorReview": "דורוהדורו — האנימציה כאן עושה דברים שצילום רגיל פשוט לא יכול."
+    },
+    {
+      "rank": 9,
       "tmdbId": 90660,
       "name": "ケンガンアシュラ",
       "nameHe": "קנגן אשורה",
@@ -153,45 +172,26 @@
       "firstAirDate": "2019-07-31",
       "seasons": 2,
       "trailerYoutubeId": "THK-VDKxvgI",
-      "editorReview": "קנגן אשורה — מחלוקות עסקיות נסגרות בקרבות גלדיאטורים, וטוקיטה רוצה רק לנצח. דם וישר. בלי שכבה מיותרת."
-    },
-    {
-      "rank": 9,
-      "tmdbId": 156898,
-      "name": "BASTARD!! －暗黒の破壊神－",
-      "nameHe": "בסטרד!! הבי מטאל, פנטזיה אפלה",
-      "overview": "כוחות מרושעים מאיימים להקים לתחייה את אנתרסקס, אלת ההרס, וממלכת מטא-ליקאנה פונה למכשף אפל והפכפך לעזרה.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/rqRCaeAkjvkxkM2yDpSlzGM1rxw.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/3KoMq6ll73zwb3ZiY04DmgAozDl.jpg",
-      "voteAverage": 7.5,
-      "genres": [
-        "אנימציה",
-        "אקשן והרפתקאות",
-        "מדע בדיוני ופנטזיה"
-      ],
-      "firstAirDate": "2022-06-30",
-      "seasons": 2,
-      "trailerYoutubeId": "_Iqc-dG8peA",
-      "editorReview": "בסטרד!! הבי מטאל, פנטזיה אפלה — אלת הרס מאיימת לקום, וממלכה פונה למכשף הפכפך. אפל, רועש, ובנוי כמו פנטזיה שלא מתנצלת."
+      "editorReview": "קנגן אשורה — עצרנו את הפרק כמה פעמים רק כדי להעריך פריים בודד."
     },
     {
       "rank": 10,
-      "tmdbId": 91997,
-      "name": "PLUTO",
-      "overview": "שבעת הרובוטים המתוחכמים ביותר בעולם ובעלי בריתם האנושיים נרצחים בזה אחר זה. הפקח גסיכט מגלה מהר מאוד שגם הוא נמצא בסכנה.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/z4FfPlZ5qyuNzc86yJCJY17l2Ur.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/oz3LT9glLNWpSQACnWlIYoSZA5M.jpg",
-      "voteAverage": 7.8,
+      "tmdbId": 114868,
+      "name": "終末のワルキューレ",
+      "nameHe": "יומני ראגנארוק",
+      "overview": "לפני שהם משמידים את האנושות, האלים נותנים לבני האדם סיכוי אחרון להוכיח שהם ראויים להינצל. הקרבות של ראגנארוק יוצאים לדרך!",
+      "posterPath": "https://image.tmdb.org/t/p/w342/ij0su26jQqSygtUzgMtD2THxMBs.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/6pSkqecoNsxSA467Z28uhVDrjXo.jpg",
+      "voteAverage": 8.4,
       "genres": [
+        "אקשן והרפתקאות",
         "אנימציה",
-        "מדע בדיוני ופנטזיה",
-        "מסתורין",
-        "פשע"
+        "מדע בדיוני ופנטזיה"
       ],
-      "firstAirDate": "2023-10-26",
-      "seasons": 1,
-      "trailerYoutubeId": "9ez8lm9I26Y",
-      "editorReview": "PLUTO — שבעת הרובוטים המתוחכמים בעולם נרצחים בזה אחר זה, והפקח מגלה שגם הוא ברשימה. שקט, מפחיד, ולא דומה לרובוט חמוד."
+      "firstAirDate": "2021-06-17",
+      "seasons": 3,
+      "trailerYoutubeId": "epbjLd6dqDY",
+      "editorReview": "יומני ראגנארוק — הצוות התערב על מי ישרוד לסוף העונה. יש כאלה שהפסידו כסף."
     }
   ]
 }

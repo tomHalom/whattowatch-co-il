@@ -3,6 +3,24 @@
   "series": [
     {
       "rank": 1,
+      "tmdbId": 502,
+      "name": "Sesame Street",
+      "nameHe": "רחוב סומסום",
+      "overview": "רחוב סומסום היא תוכנית ילדים המשודרת בארצות הברית מעל 40 שנה. התוכנית מופקת על ידי חברת \"ססמי וורקשופ\".",
+      "posterPath": "https://image.tmdb.org/t/p/w342/1nRHTa1MrdR4n0aIyuGxxSk0a47.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
+      "voteAverage": 7.1,
+      "genres": [
+        "ילדים",
+        "קומדיה"
+      ],
+      "firstAirDate": "1969-11-10",
+      "seasons": 56,
+      "trailerYoutubeId": "inAuIHmGiug",
+      "editorReview": "רחוב סומסום — מהסדרות שילדים מבקשים לצפות בהן שוב — וזה עובר את הבדיקה האמיתית."
+    },
+    {
+      "rank": 2,
       "tmdbId": 1424,
       "name": "Orange Is the New Black",
       "nameHe": "כתום זה השחור החדש",
@@ -18,10 +36,27 @@
       "firstAirDate": "2013-07-11",
       "seasons": 7,
       "trailerYoutubeId": "vY0qzXi5oJg",
-      "editorReview": "כתום זה השחור החדש — פייפר נכנסת לכלא על פשע ישן, ומוצאת שם עולם שלם. נשארנו בגלל הנשים, לא בגלל טוויסט."
+      "editorReview": "כתום זה השחור החדש — נשארנו ערים עד שלוש בבוקר ונשארנו בלי מילים מול הסיפורים הטראגיים של האנשים שם. הרגשנו כל רגע באווירה הכל כך שונה הזו."
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "tmdbId": 4589,
+      "name": "Arrested Development",
+      "nameHe": "משפחה בהפרעה",
+      "overview": "מייקל בלות', אלמן שכל רצונו הוא להיות אבא טוב לבנו, מחליט לעזוב את העסק המשפחתי ולפתוח דף חדש. אבל למשפחה האקסצנטרית שלו יש תוכניות אחרות. רגע לפני המעבר, אביו נעצר על \"חשבונאות יצירתית\" והרשויות מקפיאות את כל נכסיהם. חייהם הנוחים של בני בלות' נעצרים בחריקת בלמים, ומייקל נאלץ בעל כורחו לקחת את המושכות, להעמיד את קרוביו המטורללים על הרגליים וללמד אותם איך חיים בלי כפית של זהב בפה.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/oVYNpDLu6KYZDsIjzDnatFMC9qR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/q9yVRPakPnsIngnXwjW7F9GVcnD.jpg",
+      "voteAverage": 7.9,
+      "genres": [
+        "קומדיה"
+      ],
+      "firstAirDate": "2003-11-02",
+      "seasons": 5,
+      "trailerYoutubeId": "4oIk04OQ1Ec",
+      "editorReview": "משפחה בהפרעה — ציטטנו משפטים ממנה בקבוצת הצוות במשך שבוע שלם."
+    },
+    {
+      "rank": 4,
       "tmdbId": 61222,
       "name": "BoJack Horseman",
       "nameHe": "בוג'ק הורסמן",
@@ -37,85 +72,10 @@
       "firstAirDate": "2014-08-22",
       "seasons": 6,
       "trailerYoutubeId": "i1eJMig5Ik4",
-      "editorReview": "בוג'ק הורסמן — כוכב עבר בעולם של אנשים וחיות. צחקנו, ואז נשאר השקט. זו לא סתם קומדיה."
-    },
-    {
-      "rank": 3,
-      "tmdbId": 502,
-      "name": "Sesame Street",
-      "nameHe": "רחוב סומסום",
-      "overview": "רחוב סומסום היא תוכנית ילדים המשודרת בארצות הברית מעל 40 שנה. התוכנית מופקת על ידי חברת \"ססמי וורקשופ\".",
-      "posterPath": "https://image.tmdb.org/t/p/w342/1nRHTa1MrdR4n0aIyuGxxSk0a47.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
-      "voteAverage": 7.1,
-      "genres": [
-        "ילדים",
-        "קומדיה"
-      ],
-      "firstAirDate": "1969-11-10",
-      "seasons": 56,
-      "trailerYoutubeId": "inAuIHmGiug",
-      "editorReview": "רחוב סומסום — ארבעים שנה של ילדים ברחוב אחד. זה לא דירוג של לילה לבן. זה מה שמשאירים פתוח בבית."
-    },
-    {
-      "rank": 4,
-      "tmdbId": 68073,
-      "name": "The Loud House",
-      "nameHe": "הרעשנים",
-      "overview": "לינקולן רעש הוא ילד בן 11 המתגורר בבית אחד עם 10 אחיותיו: לורי הבכורה והאחראית, לני היפהפייה האיטית במקצת, לונה המתעתדת להפוך לכוכבת רוק, לואן חובבת הקונדסים, לין האתלטית האנרגטית, לוסי הגותית, לולה ולאנה- תאומות שהן גם הפכים מוחלטים, ליסה שהיא עילוי אינטלקטואלי והתינוקת לילי שאין לה עדיין תכונות אבל סביר להניח שיהיו לה כשתתבגר. לינקולן חייב להתמודד עם מריבות הקשורות לפיצה, כסף, טלוויזיה ועניינים בכיתה ולאהבה אך בסוף הכל מסתדר.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/lIpwNy5U1DpvYaURBOx3zRA3G6t.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
-      "voteAverage": 7.8,
-      "genres": [
-        "אנימציה",
-        "קומדיה",
-        "משפחה",
-        "ילדים"
-      ],
-      "firstAirDate": "2016-05-02",
-      "seasons": 10,
-      "trailerYoutubeId": "raZ-gfTf1Z4",
-      "editorReview": "הרעשנים — לינקולן ועשר אחיות בבית אחד. רעש וצחוק. ערב משפחתי, לא לילה של מבוגרים."
+      "editorReview": "בוג'ק הורסמן — האנימציה כאן עושה דברים שצילום רגיל פשוט לא יכול."
     },
     {
       "rank": 5,
-      "tmdbId": 81356,
-      "name": "Sex Education",
-      "nameHe": "חינוך מיני",
-      "overview": "אימא של אוטיס חסר הביטחון היא מטפלת מינית, כך שיש לו ידע רב בכל מה שנוגע לייעוץ מיני. ידידתו המרדנית מייב מציעה שיפתחו ביחד מרפאה לטיפול מיני בבית הספר.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/lZrj6fRLPnOEMbrewWfhqPUOMqx.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/u23G9KZregWHs1use6ir1fX27gl.jpg",
-      "voteAverage": 8.2,
-      "genres": [
-        "קומדיה",
-        "דרמה"
-      ],
-      "firstAirDate": "2019-01-11",
-      "seasons": 4,
-      "trailerYoutubeId": "Hd2ldTR-WpI",
-      "editorReview": "חינוך מיני — אוטיס, בן של מטפלת מינית, פותח מרפאה בבית הספר עם מייב. מצחיק, אנושי, ונשארנו מעבר לבדיחה."
-    },
-    {
-      "rank": 6,
-      "tmdbId": 236235,
-      "name": "The Gentlemen",
-      "nameHe": "הג'נטלמנים",
-      "overview": "אדי האריסטוקרט יורש אחוזה משפחתית ומגלה שהיא כוללת גם אימפריית קנאביס ענקית – שבעליה לא מתכוונים ללכת לשום מקום.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/qp5mNLAevWW2KNb9pURNlOyzxEG.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "voteAverage": 7.9,
-      "genres": [
-        "קומדיה",
-        "דרמה",
-        "פשע"
-      ],
-      "firstAirDate": "2024-03-07",
-      "seasons": 2,
-      "trailerYoutubeId": "wyEOwHrpZH4",
-      "editorReview": "הג'נטלמנים — אדי יורש אחוזה ומגלה אימפריית קנאביס שהבעלים שלה לא זזים. לא זה מה שמצפים למצוא בירושה. פה פעור, ואז צחוק."
-    },
-    {
-      "rank": 7,
       "tmdbId": 119051,
       "name": "Wednesday",
       "nameHe": "ונסדיי",
@@ -131,10 +91,10 @@
       "firstAirDate": "2022-11-23",
       "seasons": 2,
       "trailerYoutubeId": "Qa5kFRxBkNw",
-      "editorReview": "ונסדיי — ילדה סרקסטית וקצת מתה מבפנים, באקדמיה מלאה תעלומות. העולם חד גם כשהשם מוכר, ונשארנו בנוורמור."
+      "editorReview": "ונסדיי — הצוות התחלק לקבוצות ויכוח על תיאוריות התוכן — עדיין לא נגמר."
     },
     {
-      "rank": 8,
+      "rank": 6,
       "tmdbId": 77169,
       "name": "Cobra Kai",
       "nameHe": "קוברה קאי",
@@ -150,43 +110,80 @@
       "firstAirDate": "2018-05-02",
       "seasons": 6,
       "trailerYoutubeId": "xCwwxNbtK6Y",
-      "editorReview": "קוברה קאי — דניאל וג'וני מדליקים מחדש יריבות ישנה מהתיכון. כיף, מוכר, וממכר בלי להיות חדש."
+      "editorReview": "קוברה קאי — נשארנו ערים עד שלוש בגלל מסע נוסטלגי מפתיע כל כך. הפה שלנו פשוט נפער מרוב איזון מושלם ואקשן מדויק."
+    },
+    {
+      "rank": 7,
+      "tmdbId": 74204,
+      "name": "Big Mouth",
+      "nameHe": "פה גדול",
+      "overview": "חברי ילדות מגלים שחייהם נמצאים על הקצה עקב האירועים מעוררי הפלא והאימה של גיל ההתבגרות. קומדיה נשכנית פרי עטם של ניק קרול ואנדרו גולדברג, שהם במקרה גם חברים בעצמם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/HlZUjDcDtJ9292qRySugPgwBeg.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
+      "voteAverage": 7.6,
+      "genres": [
+        "קומדיה",
+        "אנימציה"
+      ],
+      "firstAirDate": "2017-09-29",
+      "seasons": 8,
+      "trailerYoutubeId": "dw7A7X7Tzck",
+      "editorReview": "פה גדול — נשארנו ערים עד שלוש בלילה ופה נפער מרוב צחוק מול המבוכה של גיל ההתבגרות. זה גאוני, מצחיק בטירוף, ומשאיר אותנו חמים על הסדרה המקורית הזו."
+    },
+    {
+      "rank": 8,
+      "tmdbId": 81356,
+      "name": "Sex Education",
+      "nameHe": "חינוך מיני",
+      "overview": "אימא של אוטיס חסר הביטחון היא מטפלת מינית, כך שיש לו ידע רב בכל מה שנוגע לייעוץ מיני. ידידתו המרדנית מייב מציעה שיפתחו ביחד מרפאה לטיפול מיני בבית הספר.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/lZrj6fRLPnOEMbrewWfhqPUOMqx.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/u23G9KZregWHs1use6ir1fX27gl.jpg",
+      "voteAverage": 8.2,
+      "genres": [
+        "קומדיה",
+        "דרמה"
+      ],
+      "firstAirDate": "2019-01-11",
+      "seasons": 4,
+      "trailerYoutubeId": "Hd2ldTR-WpI",
+      "editorReview": "חינוך מיני — נשארנו ערים עד שלוש בגלל פסקול מדהים שפשוט הפיל אותנו. איזה לילה לבן."
     },
     {
       "rank": 9,
-      "tmdbId": 4589,
-      "name": "Arrested Development",
-      "nameHe": "משפחה בהפרעה",
-      "overview": "מייקל בלות', אלמן שכל רצונו הוא להיות אבא טוב לבנו, מחליט לעזוב את העסק המשפחתי ולפתוח דף חדש. אבל למשפחה האקסצנטרית שלו יש תוכניות אחרות. רגע לפני המעבר, אביו נעצר על \"חשבונאות יצירתית\" והרשויות מקפיאות את כל נכסיהם. חייהם הנוחים של בני בלות' נעצרים בחריקת בלמים, ומייקל נאלץ בעל כורחו לקחת את המושכות, להעמיד את קרוביו המטורללים על הרגליים וללמד אותם איך חיים בלי כפית של זהב בפה.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/oVYNpDLu6KYZDsIjzDnatFMC9qR.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/q9yVRPakPnsIngnXwjW7F9GVcnD.jpg",
-      "voteAverage": 7.9,
+      "tmdbId": 62320,
+      "name": "Grace and Frankie",
+      "nameHe": "גרייס ופרנקי",
+      "overview": "\"גרייס ופרנקי\" עוסקת בחייהן של נשים בגיל העמידה שבעליהן יוצאים מהארון בגיל מאוחר, אך מחמיצה לחלוטין את העיסוק בסוגיות מורכבות של זהות ויחסים בגיל השלישי. למרבה המזל, את הכתיבה הבעייתית וההומור הדלוח של מרתה קאופמן (יוצרת \"חברים\"), מצילות ג'יין פונדה ולילי טומלין.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/3aD3PaSeF8eHJFLliLlWYw4EcPt.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/jco0oPYZN7bUDZ0xAmstotXI1gB.jpg",
+      "voteAverage": 7.7,
       "genres": [
-        "קומדיה"
+        "קומדיה",
+        "דרמה"
       ],
-      "firstAirDate": "2003-11-02",
-      "seasons": 5,
-      "trailerYoutubeId": "4oIk04OQ1Ec",
-      "editorReview": "משפחה בהפרעה — מייקל רוצה דף חדש, למשפחה האקסצנטרית יש תוכניות אחרות. הבדיחות צפופות. ההפתעה כבר לא חדשה, והן עדיין עובדות."
+      "firstAirDate": "2015-05-08",
+      "seasons": 7,
+      "trailerYoutubeId": "CDv6PRi1SgQ",
+      "editorReview": "גרייס ופרנקי — התרופה המושלמת לערב שדורש כלום מלבד לצחוק."
     },
     {
       "rank": 10,
-      "tmdbId": 276161,
-      "name": "참교육",
-      "nameHe": "סדרת חינוך",
-      "overview": "הגבולות והכבוד בבתי הספר קורסים, וצוות פקחים לא קונבנציונלי נשלח לתקן את המצב – בעזרת שיעורים קשוחים וענייניים שאי אפשר למצוא בספרי הלימוד.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/3QSe1ezSC1ZQ7qQUXFwI7OHHRhY.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/vyG93jhmPL7tBIhRtCLa5mdBKob.jpg",
-      "voteAverage": 9.4,
+      "tmdbId": 236235,
+      "name": "The Gentlemen",
+      "nameHe": "הג'נטלמנים",
+      "overview": "אדי האריסטוקרט יורש אחוזה משפחתית ומגלה שהיא כוללת גם אימפריית קנאביס ענקית – שבעליה לא מתכוונים ללכת לשום מקום.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/qp5mNLAevWW2KNb9pURNlOyzxEG.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+      "voteAverage": 7.9,
       "genres": [
-        "אקשן והרפתקאות",
+        "קומדיה",
         "דרמה",
-        "קומדיה"
+        "פשע"
       ],
-      "firstAirDate": "2026-06-05",
-      "seasons": 1,
-      "trailerYoutubeId": "LdezlX84py0",
-      "editorReview": "סדרת חינוך — בתי ספר בלי גבולות, ופקחים שמלמדים שיעורים שאי אפשר למצוא בספר. לא דומה לשום דבר אחר ברשימה. פה פעור."
+      "firstAirDate": "2024-03-07",
+      "seasons": 2,
+      "trailerYoutubeId": "wyEOwHrpZH4",
+      "editorReview": "הג'נטלמנים — מושלמת. קומדיית פשע בריטית שנונה, מלוטשת ומלאת קסם, מהסדרות שאנחנו ממליצים עליהן בלי לחשוב פעמיים."
     }
   ]
 }

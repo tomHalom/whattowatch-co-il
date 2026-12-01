@@ -3,25 +3,6 @@
   "series": [
     {
       "rank": 1,
-      "tmdbId": 63333,
-      "name": "The Last Kingdom",
-      "nameHe": "הממלכה האחרונה",
-      "overview": "במאה ה-9 לספירה, המדינה שאנו מכירים כיום כאנגליה הייתה מורכבת מממלכות נפרדות, וסבלה מפלישות של הויקינגים מדנמרק. הסדרה עוקבת אחר אות'רד, יורש עצר אנגלי לעיר \"בבנבורג\" שבהיותו ילד, נלקח בשבי עם הדנים וגדל בקרבם. דודו של אות'רד תבע בעלות על העיר והכריז על נאמנותו לדנים. בבגרותו, אות'רד חוזר על מנת לכבוש את העיר שנלקחה ממנו שלא כחוק, ואולי אף לאחד את כל ממלכות אנגליה תוך כדי שהוא נקרע בנאמנותו בין הדנים שגידלו אותו לאנגלים בני עמו.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
-      "voteAverage": 8.3,
-      "genres": [
-        "אקשן והרפתקאות",
-        "דרמה",
-        "מלחמה ופוליטיקה"
-      ],
-      "firstAirDate": "2015-10-10",
-      "seasons": 5,
-      "trailerYoutubeId": "NNBNX34mO34",
-      "editorReview": "הממלכה האחרונה — אות'רד נקרע בין הדנים שגידלו אותו לאנגלים בני עמו, במאה של פלישות. אפוס מוכר. הוא עדיין סוחף."
-    },
-    {
-      "rank": 2,
       "tmdbId": 45790,
       "name": "ジョジョの奇妙な冒険",
       "nameHe": "ההרפתקה המוזרה של ג'וג'ו",
@@ -37,10 +18,10 @@
       "firstAirDate": "2012-10-06",
       "seasons": 6,
       "trailerYoutubeId": "fOvrr5izejw",
-      "editorReview": "ההרפתקה המוזרה של ג'וג'ו — ישבנו מול זה יותר מדי לילות. יריבות של אצילים, מסכת אבן, ונכד שממשיך מאה שנה אחר כך: אף סדרה לא נראית ככה, ובדיוק בשביל זה היא בראש."
+      "editorReview": "ההרפתקה המוזרה של ג'וג'ו — הומור לכל הגילאים בלי שאף רגע מרגיש מיותר."
     },
     {
-      "rank": 3,
+      "rank": 2,
       "tmdbId": 66732,
       "name": "Stranger Things",
       "nameHe": "דברים מוזרים",
@@ -56,29 +37,10 @@
       "firstAirDate": "2016-07-15",
       "seasons": 5,
       "trailerYoutubeId": "b9EkMc79ZSU",
-      "editorReview": "דברים מוזרים — ילד נעלם, ניסויים סודיים, וילדה מוזרה. העיירה הקטנה הזו עדיין סוגרת את הפה, גם אחרי כמה עונות."
+      "editorReview": "דברים מוזרים — הצוות התערב על מי ישרוד לסוף העונה. יש כאלה שהפסידו כסף."
     },
     {
-      "rank": 4,
-      "tmdbId": 105248,
-      "name": "Cyberpunk: Edgerunners",
-      "overview": "במציאות דיסטופית עתירת שחיתות ושתלים קיברנטיים, ילד רחוב מוכשר אך פרוע שואף להפוך לשכיר חרב פורע חוק – אדג'ראנר.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/loTADcLLX6Ls3TU3tWb4Y3VcYNE.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/w0lU7U89Fm4K8BQD4hJQpQthxu9.jpg",
-      "voteAverage": 8.5,
-      "genres": [
-        "אנימציה",
-        "אקשן והרפתקאות",
-        "מדע בדיוני ופנטזיה",
-        "פשע"
-      ],
-      "firstAirDate": "2022-09-13",
-      "seasons": 2,
-      "trailerYoutubeId": "JtqIas3bYhg",
-      "editorReview": "Cyberpunk: Edgerunners — ילד רחוב, שתלים, ורצון להיות אדג'ראנר. צפינו עד שהשחר עלה. הוויזואליה והכאב לא דומים לשום דבר אחר שראינו השנה."
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "tmdbId": 4194,
       "name": "Star Wars: The Clone Wars",
       "nameHe": "מלחמת הכוכבים: מלחמות המשובטים",
@@ -89,15 +51,17 @@
       "genres": [
         "אקשן והרפתקאות",
         "מדע בדיוני ופנטזיה",
-        "אנימציה"
+        "אנימציה",
+        "דרמה",
+        "מלחמה ופוליטיקה"
       ],
       "firstAirDate": "2008-10-03",
       "seasons": 7,
       "trailerYoutubeId": "ZLW2jkd6E7g",
-      "editorReview": "מלחמת הכוכבים: מלחמות המשובטים — מלחמת המשובטים, ג'די, ואנקין מול הצד האפל. למי שכבר בגלקסיה. לא הפתעה חדשה."
+      "editorReview": "מלחמת הכוכבים: מלחמות המשובטים — הסטאנטים כאן גורמים לשכוח שיש בכלל תקציב הפקה מוגבל."
     },
     {
-      "rank": 6,
+      "rank": 4,
       "tmdbId": 93405,
       "name": "오징어 게임",
       "nameHe": "משחק הדיונון",
@@ -113,10 +77,28 @@
       "firstAirDate": "2021-09-17",
       "seasons": 3,
       "trailerYoutubeId": "oqxAJKy0ii4",
-      "editorReview": "משחק הדיונון — משחקי ילדים, פרס ענק, ואנשים בקשיים שלא מבינים את המחיר. ישבנו בלי לזוז. הרעיון הזה סוגר את הפה."
+      "editorReview": "משחק הדיונון — בדיוק מה שצריך כשמחפשים משהו שלא מבקש מחשבה, רק ריקושטים."
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "tmdbId": 71912,
+      "name": "The Witcher",
+      "nameHe": "המכשף",
+      "overview": "גראלט מריוויה, צייד מפלצות שעבר מוטציה, יוצא למסע בעקבות גורלו, בעולם מסוכסך שבו בני האדם הם לא פעם מרושעים יותר ממפלצות.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/lwWteiaop5Q4waZpd4w0SHTZtFx.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/foGkPxpw9h8zln81j63mix5B7m8.jpg",
+      "voteAverage": 7.9,
+      "genres": [
+        "מדע בדיוני ופנטזיה",
+        "אקשן והרפתקאות"
+      ],
+      "firstAirDate": "2019-12-20",
+      "seasons": 4,
+      "trailerYoutubeId": "eb90gqGYP9c",
+      "editorReview": "המכשף — ההשקעה בעולם ניכרת בכל פינה — עצרנו כמה פעמים רק להסתכל."
+    },
+    {
+      "rank": 6,
       "tmdbId": 77169,
       "name": "Cobra Kai",
       "nameHe": "קוברה קאי",
@@ -132,28 +114,29 @@
       "firstAirDate": "2018-05-02",
       "seasons": 6,
       "trailerYoutubeId": "xCwwxNbtK6Y",
-      "editorReview": "קוברה קאי — דניאל וג'וני מדליקים מחדש יריבות ישנה מהתיכון. כיף, מוכר, וממכר בלי להיות חדש."
+      "editorReview": "קוברה קאי — הסטאנטים כאן גורמים לשכוח שיש בכלל תקציב הפקה מוגבל."
+    },
+    {
+      "rank": 7,
+      "tmdbId": 63333,
+      "name": "The Last Kingdom",
+      "nameHe": "הממלכה האחרונה",
+      "overview": "במאה ה-9 לספירה, המדינה שאנו מכירים כיום כאנגליה הייתה מורכבת מממלכות נפרדות, וסבלה מפלישות של הויקינגים מדנמרק. הסדרה עוקבת אחר אות'רד, יורש עצר אנגלי לעיר \"בבנבורג\" שבהיותו ילד, נלקח בשבי עם הדנים וגדל בקרבם. דודו של אות'רד תבע בעלות על העיר והכריז על נאמנותו לדנים. בבגרותו, אות'רד חוזר על מנת לכבוש את העיר שנלקחה ממנו שלא כחוק, ואולי אף לאחד את כל ממלכות אנגליה תוך כדי שהוא נקרע בנאמנותו בין הדנים שגידלו אותו לאנגלים בני עמו.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/qh2KjqxaVGzQIs3ZiXIUKZfpVvl.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
+      "voteAverage": 8.3,
+      "genres": [
+        "אקשן והרפתקאות",
+        "דרמה",
+        "מלחמה ופוליטיקה"
+      ],
+      "firstAirDate": "2015-10-10",
+      "seasons": 5,
+      "trailerYoutubeId": "NNBNX34mO34",
+      "editorReview": "הממלכה האחרונה — נשארנו ערים עד שלוש לפנות בוקר והפה שלנו נער פתוח מרוב פסקול מדהים ומשחק אדיר. זה שווה כל רגע, למרות שהזמן עובר והדמויות הצעירות מסרבות להזקן."
     },
     {
       "rank": 8,
-      "tmdbId": 71912,
-      "name": "The Witcher",
-      "nameHe": "המכשף",
-      "overview": "גראלט מריוויה, צייד מפלצות שעבר מוטציה, יוצא למסע בעקבות גורלו, בעולם מסוכסך שבו בני האדם הם לא פעם מרושעים יותר ממפלצות.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/lwWteiaop5Q4waZpd4w0SHTZtFx.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/foGkPxpw9h8zln81j63mix5B7m8.jpg",
-      "voteAverage": 7.9,
-      "genres": [
-        "מדע בדיוני ופנטזיה",
-        "אקשן והרפתקאות"
-      ],
-      "firstAirDate": "2019-12-20",
-      "seasons": 4,
-      "trailerYoutubeId": "eb90gqGYP9c",
-      "editorReview": "המכשף — צייד מפלצות בעולם שבו בני אדם מרושעים יותר. המוכר עובד. הוא לא הפתיע אותנו מחדש."
-    },
-    {
-      "rank": 9,
       "tmdbId": 94605,
       "name": "Arcane",
       "nameHe": "ארקיין",
@@ -169,26 +152,45 @@
       "firstAirDate": "2021-11-06",
       "seasons": 2,
       "trailerYoutubeId": "W4gLFBNGgiY",
-      "editorReview": "ארקיין — שתי אחיות משני צדי מלחמה בין פילטובר לזאון. טכנולוגיה קסומה, ואמונות שלא יושבות באותו חדר. פה פתוח, לא עוד אנימציה יפה."
+      "editorReview": "ארקיין — הומור לכל הגילאים בלי שאף רגע מרגיש מיותר."
+    },
+    {
+      "rank": 9,
+      "tmdbId": 61889,
+      "name": "Marvel's Daredevil",
+      "nameHe": "דרדוויל",
+      "overview": "מאט מורדוק הוא עורך דין עיוור בשעות היום, אשר משתמש ביתר חושיו המחודדים כדי להילחם בפשע בשעות הלילה בשכונת הלז קיטשן שבניו יורק. בילדותו, מאט נחשף לחומר כימי לאחר שהיה מעורב בתאונה. כתוצאה מכך, מאט התעוור אך יתר חושיו התפתחו. בבגרותו, מאט פותח משרד עורכי דין. עם זאת, בשל חוסר אמונו במערכת המשפט, מאט בוחר ללבוש מסכה בלילות ולרדוף אחרי פושעים מקריים או כאלה שהוא לא הצליח להרשיע בבית המשפט.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/4OVoNmNPmPk1gJ2PXbVcecfCVAd.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/pPALpad1Fh14g7ejyQjqKzlhrBw.jpg",
+      "voteAverage": 8.2,
+      "genres": [
+        "פשע",
+        "דרמה",
+        "אקשן והרפתקאות"
+      ],
+      "firstAirDate": "2015-04-10",
+      "seasons": 3,
+      "trailerYoutubeId": "jAy6NJ_D5vU",
+      "editorReview": "דרדוויל — נשארנו ערים עד שלוש בגלל מכות כאלה טובות ואפלות. צ'ארلي קוקס ווינסנט ד'אונופריו השאירו לנו פה פעור."
     },
     {
       "rank": 10,
-      "tmdbId": 67178,
-      "name": "Marvel's The Punisher",
-      "nameHe": "המעניש",
-      "overview": "המעניש הוא האלטר אגו שאימץ פרנק קאסל, איש צבא מנוסה אשר בני משפחתו נרצחים בידי מאפיונר לאחר שהיו עדים לרצח כנופיה. קאסל נלחם מלחמת חורמה של איש אחד נגד המאפיה וכלל הפושעים תוך שימוש במגוון רחב של כלי נשק ונקיטת אלימות ואף ביצוע עבירות בעצמו, כגון חטיפה, סחיטה ועינויים. בהיותו איש צבא ותיק, קאסל מיומן באמנויות לחימה, התחמקות והטעיה וקרב פנים אל פנים.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/hRYXsjhHtoNdNpEDzuFzj4Qs8Su.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/9czVEnJemvP6gcJlMEjUeuISL1c.jpg",
-      "voteAverage": 8.2,
+      "tmdbId": 2328,
+      "name": "Power Rangers",
+      "nameHe": "פאוור ריינג'רס",
+      "overview": "חבורת נערים מתבגרים רגילים נבחרים כדי להפוך להיות הפאוור ריינג'רס. עליהם להשתמש בכוחות החדשים שלהם כדי להילחם בכוחות הרשע ולהציל את העולם מחורבן.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/qx3SJlAp2RK656TusqKx1qEqVMW.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/i01wnWz0Z3rMATqbkAVLHEaGbNP.jpg",
+      "voteAverage": 7.1,
       "genres": [
         "אקשן והרפתקאות",
-        "פשע",
-        "דרמה"
+        "מדע בדיוני ופנטזיה",
+        "ילדים"
       ],
-      "firstAirDate": "2017-11-17",
-      "seasons": 2,
-      "trailerYoutubeId": "s4QV6OZdmWY",
-      "editorReview": "המעניש — פרנק קאסל אחרי שהמשפחה נרצחת, ויוצא לבד נגד המאפיה. קשה, מוכר, ובלי לק של גיבור."
+      "firstAirDate": "1993-08-28",
+      "seasons": 30,
+      "trailerYoutubeId": "igDQns34c3s",
+      "editorReview": "פאוור ריינג'רס — הפרק האחרון גרם לאחד מאיתנו לזרוק פופקורן על הקיר. שווה."
     }
   ]
 }

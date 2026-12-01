@@ -3,44 +3,62 @@
   "series": [
     {
       "rank": 1,
-      "tmdbId": 78191,
-      "name": "You",
-      "nameHe": "את",
-      "overview": "בחור מקסים להחריד ומסוכן בטירוף לא בוחל באמצעים כדי להיכנס לחייהן של הנשים שהוא אובססיבי כלפיהן.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/25tJvflLhPYbC4zLrNCRcx6rTfc.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/wY1US9I51xxkwDJXQp6ktmhfh2Z.jpg",
-      "voteAverage": 8,
+      "tmdbId": 42009,
+      "name": "Black Mirror",
+      "nameHe": "מראה שחורה",
+      "overview": "אנתולוגיה מרתקת של סיפורים מצמררים, החושפת את תכונותיו המעוותות ביותר של המין האנושי לצד חידושיו הגדולים ביותר, ועוד.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/vYGqegw5sDtVNLuW6EU8bSyKprL.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+      "voteAverage": 8.3,
       "genres": [
-        "מסתורין",
-        "פשע",
-        "דרמה"
+        "מדע בדיוני ופנטזיה",
+        "דרמה",
+        "מסתורין"
       ],
-      "firstAirDate": "2018-09-09",
-      "seasons": 5,
-      "trailerYoutubeId": "v99ooSjCVhg",
-      "editorReview": "את — בחור מקסים שנכנס לחייהן של נשים בכל מחיר. לא נשארנו כי זה כיף. נשארנו כי אי אפשר להסיט מבט."
+      "firstAirDate": "2011-12-04",
+      "seasons": 7,
+      "trailerYoutubeId": "1iqra1ojEvM",
+      "editorReview": "מראה שחורה — הצוות התחלק לקבוצות ויכוח על תיאוריות התוכן — עדיין לא נגמר."
     },
     {
       "rank": 2,
-      "tmdbId": 1424,
-      "name": "Orange Is the New Black",
-      "nameHe": "כתום זה השחור החדש",
-      "overview": "פייפר צ'פמן, אישה לבנה מהמעמד הבינוני-גבוה נשלחת לכלא למשך 15 חודשים בגלל פשע שביצעה לפני עשר שנים - הברחת מזוודה שמלאה בכסף מעסקאות סמים. המזוודה שייכת לאלכס - מבריחת סמים בינלאומית ובנוסף לכך בת זוגה לשעבר של פייפר. העלילה עוקבת אחר הדמויות השונות בכלא והתמודדות של פייפר מולן.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/5zrjW4jB69Y4bdemOnnYXHBVWCi.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/zJiWhsEYCy5BkFCBONoMnUunyZQ.jpg",
-      "voteAverage": 7.6,
+      "tmdbId": 69740,
+      "name": "Ozark",
+      "nameHe": "אוזרק",
+      "overview": "יועץ פיננסי גורר את משפחתו משיקגו אל הרי האוזרק במיזורי, שם הוא חייב להלבין 500 מיליון דולרים בחמש שנים כדי לפייס ברון סמים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/7FSzYFQZAuZuXuXYqrRkHut1clR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/aatG9iVAUL7U7OyFEmupESpOrD2.jpg",
+      "voteAverage": 8.2,
       "genres": [
-        "דרמה",
-        "קומדיה",
-        "פשע"
+        "פשע",
+        "דרמה"
       ],
-      "firstAirDate": "2013-07-11",
-      "seasons": 7,
-      "trailerYoutubeId": "vY0qzXi5oJg",
-      "editorReview": "כתום זה השחור החדש — פייפר נכנסת לכלא על פשע ישן, ומוצאת שם עולם שלם. נשארנו בגלל הנשים, לא בגלל טוויסט."
+      "firstAirDate": "2017-07-21",
+      "seasons": 4,
+      "trailerYoutubeId": "5hAXVqrljbs",
+      "editorReview": "אוזרק — עוד סדרת פשע שמצליחה להרגיש כמו הראשונה שראינו בז'אנר."
     },
     {
       "rank": 3,
+      "tmdbId": 82104,
+      "name": "The Order",
+      "nameHe": "המסדר",
+      "overview": "תלמיד קולג' הנחוש לנקום את דם אימו מצטרף למסדר סודי. מהר מאוד הוא מגלה שנקלע למלחמה בין אנשי זאב למכשפים העוסקים בקסמים אפלים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/bjFCxCFnLjEl39eEeFqpxGC6ruw.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/AtcZyZizpGhofYumo1JrjuIFkXv.jpg",
+      "voteAverage": 7.6,
+      "genres": [
+        "דרמה",
+        "מסתורין",
+        "מדע בדיוני ופנטזיה"
+      ],
+      "firstAirDate": "2019-03-07",
+      "seasons": 2,
+      "trailerYoutubeId": "iD-cFgDDuqM",
+      "editorReview": "המסדר — השארנו לילה לבן בשביל הטוויסטים האלה, וגבריאל בסוף נכנסה לנו ללב. נשארנו פעורי פה בסוף העונה."
+    },
+    {
+      "rank": 4,
       "tmdbId": 67744,
       "name": "MINDHUNTER",
       "nameHe": "מיינד האנטר",
@@ -55,26 +73,7 @@
       "firstAirDate": "2017-10-13",
       "seasons": 2,
       "trailerYoutubeId": "evdxH50J3rs",
-      "editorReview": "מיינד האנטר — שני סוכנים נכנסים לראש של רוצחים ומתקרבים יותר מדי. שקט, כבד, ונשאר אחרי שהפרק נגמר."
-    },
-    {
-      "rank": 4,
-      "tmdbId": 96677,
-      "name": "Lupin",
-      "nameHe": "לופן",
-      "overview": "הגנב הג'נטלמני אסאן דיופ שואב השראה מהרפתקאותיו של ארסן לופן, ויוצא להתנקם במשפחה העשירה שאחראית למות אביו.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/yeDvmW387pW0Z0r4PZW6rkKHwXx.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
-      "voteAverage": 7.7,
-      "genres": [
-        "פשע",
-        "דרמה",
-        "מסתורין"
-      ],
-      "firstAirDate": "2021-01-08",
-      "seasons": 3,
-      "trailerYoutubeId": "ga0iTWXCGa0",
-      "editorReview": "לופן — חשבנו שננחש את הגניבה הבאה. אסאן, ששואב מארסן לופן ויוצא אחרי המשפחה שלקחה לו את האב, סגר לנו את הפה בכל פעם."
+      "editorReview": "מיינד האנטר — נשארנו ערים עד שלוש בגלל הראיונות המרתקים עם הרוצחים הכלואים. הפה שלנו נפער מול האומץ של סוכני ה-FBI ששינו את חקר הפשיעה."
     },
     {
       "rank": 5,
@@ -93,26 +92,25 @@
       "firstAirDate": "2016-07-15",
       "seasons": 5,
       "trailerYoutubeId": "b9EkMc79ZSU",
-      "editorReview": "דברים מוזרים — ילד נעלם, ניסויים סודיים, וילדה מוזרה. העיירה הקטנה הזו עדיין סוגרת את הפה, גם אחרי כמה עונות."
+      "editorReview": "דברים מוזרים — לא הכי מקורית בעולם, אבל מבצעת כל טרופ בביטחון שגורם לזה לא להפריע."
     },
     {
       "rank": 6,
-      "tmdbId": 105248,
-      "name": "Cyberpunk: Edgerunners",
-      "overview": "במציאות דיסטופית עתירת שחיתות ושתלים קיברנטיים, ילד רחוב מוכשר אך פרוע שואף להפוך לשכיר חרב פורע חוק – אדג'ראנר.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/loTADcLLX6Ls3TU3tWb4Y3VcYNE.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/w0lU7U89Fm4K8BQD4hJQpQthxu9.jpg",
-      "voteAverage": 8.5,
+      "tmdbId": 291507,
+      "name": "The Body",
+      "nameHe": "גוף ונשמה",
+      "overview": "ליל כל הקדושים. טקס חניכה של להקת רקדניות משתבש, והן שוקעות ברגשות אשם קתוליים, תשוקות טמאות וחזיונות רפאים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/r6pOom5lqbqsa0EByRDoelOXSes.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "voteAverage": 8.1,
       "genres": [
-        "אנימציה",
-        "אקשן והרפתקאות",
-        "מדע בדיוני ופנטזיה",
-        "פשע"
+        "מסתורין",
+        "דרמה"
       ],
-      "firstAirDate": "2022-09-13",
-      "seasons": 2,
-      "trailerYoutubeId": "JtqIas3bYhg",
-      "editorReview": "Cyberpunk: Edgerunners — ילד רחוב, שתלים, ורצון להיות אדג'ראנר. צפינו עד שהשחר עלה. הוויזואליה והכאב לא דומים לשום דבר אחר שראינו השנה."
+      "firstAirDate": "2026-11-11",
+      "seasons": 1,
+      "trailerYoutubeId": "wl7uj7n7DoY",
+      "editorReview": "גוף ונשמה — ניחשנו לא נכון בכל תחנה. מרגיש נורא, אבל בכיף."
     },
     {
       "rank": 7,
@@ -130,10 +128,29 @@
       "firstAirDate": "2016-01-25",
       "seasons": 6,
       "trailerYoutubeId": "X4bF_quwNtw",
-      "editorReview": "לוציפר — שליט הגיהנום משתעמם ויורד לעולם. כריזמה. לא הפתעה."
+      "editorReview": "לוציפר — ראינו את הטריילר וחשבנו שניקח את הזמן, אבל גמרנו חצי עונה באותו יום ורצינו עוד. השטן פשוט לא יכול לשקר והפה שלנו פשוט נפעָר."
     },
     {
       "rank": 8,
+      "tmdbId": 1424,
+      "name": "Orange Is the New Black",
+      "nameHe": "כתום זה השחור החדש",
+      "overview": "פייפר צ'פמן, אישה לבנה מהמעמד הבינוני-גבוה נשלחת לכלא למשך 15 חודשים בגלל פשע שביצעה לפני עשר שנים - הברחת מזוודה שמלאה בכסף מעסקאות סמים. המזוודה שייכת לאלכס - מבריחת סמים בינלאומית ובנוסף לכך בת זוגה לשעבר של פייפר. העלילה עוקבת אחר הדמויות השונות בכלא והתמודדות של פייפר מולן.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/5zrjW4jB69Y4bdemOnnYXHBVWCi.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/zJiWhsEYCy5BkFCBONoMnUunyZQ.jpg",
+      "voteAverage": 7.6,
+      "genres": [
+        "דרמה",
+        "קומדיה",
+        "פשע"
+      ],
+      "firstAirDate": "2013-07-11",
+      "seasons": 7,
+      "trailerYoutubeId": "vY0qzXi5oJg",
+      "editorReview": "כתום זה השחור החדש — לא ממהרת לשום מקום, ודווקא זו הסיבה שקשה לעזוב אותה."
+    },
+    {
+      "rank": 9,
       "tmdbId": 93405,
       "name": "오징어 게임",
       "nameHe": "משחק הדיונון",
@@ -149,45 +166,25 @@
       "firstAirDate": "2021-09-17",
       "seasons": 3,
       "trailerYoutubeId": "oqxAJKy0ii4",
-      "editorReview": "משחק הדיונון — משחקי ילדים, פרס ענק, ואנשים בקשיים שלא מבינים את המחיר. ישבנו בלי לזוז. הרעיון הזה סוגר את הפה."
-    },
-    {
-      "rank": 9,
-      "tmdbId": 42009,
-      "name": "Black Mirror",
-      "nameHe": "מראה שחורה",
-      "overview": "אנתולוגיה מרתקת של סיפורים מצמררים, החושפת את תכונותיו המעוותות ביותר של המין האנושי לצד חידושיו הגדולים ביותר, ועוד.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/vYGqegw5sDtVNLuW6EU8bSyKprL.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
-      "voteAverage": 8.3,
-      "genres": [
-        "מדע בדיוני ופנטזיה",
-        "דרמה",
-        "מסתורין"
-      ],
-      "firstAirDate": "2011-12-04",
-      "seasons": 7,
-      "trailerYoutubeId": "1iqra1ojEvM",
-      "editorReview": "מראה שחורה — סיפורים נפרדים על הצד המעוות של החידוש האנושי. כל אחד הוא לילה אחר. בשביל זה נשארים."
+      "editorReview": "משחק הדיונון — האדרנלין פה אמיתי — קשה להשהות באמצע קרב."
     },
     {
       "rank": 10,
-      "tmdbId": 236235,
-      "name": "The Gentlemen",
-      "nameHe": "הג'נטלמנים",
-      "overview": "אדי האריסטוקרט יורש אחוזה משפחתית ומגלה שהיא כוללת גם אימפריית קנאביס ענקית – שבעליה לא מתכוונים ללכת לשום מקום.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/qp5mNLAevWW2KNb9pURNlOyzxEG.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "voteAverage": 7.9,
+      "tmdbId": 212907,
+      "name": "La promesa",
+      "overview": "תקציר יתעדכן בקרוב.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/y656ZhHU2Hh3bmC5vBtMa2vKpUM.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/1bUJrX1j5FepXrGM4cOX7vjfsjm.jpg",
+      "voteAverage": 8.6,
       "genres": [
-        "קומדיה",
         "דרמה",
-        "פשע"
+        "מסתורין",
+        "סבון"
       ],
-      "firstAirDate": "2024-03-07",
-      "seasons": 2,
-      "trailerYoutubeId": "wyEOwHrpZH4",
-      "editorReview": "הג'נטלמנים — אדי יורש אחוזה ומגלה אימפריית קנאביס שהבעלים שלה לא זזים. לא זה מה שמצפים למצוא בירושה. פה פעור, ואז צחוק."
+      "firstAirDate": "2023-01-12",
+      "seasons": 5,
+      "trailerYoutubeId": null,
+      "editorReview": "La promesa — לא הכי \"קלילה\", אבל בהחלט הכי מדויקת שראינו הרבה זמן."
     }
   ]
 }

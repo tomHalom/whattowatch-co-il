@@ -3,6 +3,76 @@
   "series": [
     {
       "rank": 1,
+      "tmdbId": 87083,
+      "name": "Formula 1: Drive to Survive",
+      "nameHe": "Formula 1: המרוץ לניצחון",
+      "overview": "נהגים, מנהלים ובעלי קבוצות חיים במסלול המהיר – גם מחוץ למסלול המרוצים – במהלך עוד עונה קשוחה של מרוצי פורמולה 1.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/xefmNmSGCApfRPaqhIRTaAjFlpo.jpg",
+      "voteAverage": 8.2,
+      "genres": [
+        "דוקומנטרי"
+      ],
+      "firstAirDate": "2019-03-08",
+      "seasons": 8,
+      "trailerYoutubeId": "wtJPe1ksS6E",
+      "editorReview": "Formula 1: המרוץ לניצחון — לא ציפינו לזה, ובדיוק בשביל זה יש רשימה כזו."
+    },
+    {
+      "rank": 2,
+      "tmdbId": 118043,
+      "name": "Amend: The Fight for America",
+      "nameHe": "לתקן: המאבק על אמריקה",
+      "overview": "סדרה תיעודית בהנחייתו של ויל סמית', הבוחנת את התפתחות המאבק העקוב מדם לשוויון זכויות באמריקה כפי שהוא משתקף בתיקון ה-14 לחוקה האמריקאית.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/sGjTwbXSwKiyvkNURipvicW6scJ.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/dVTyx2n13PvEG44iH40DdaNym2A.jpg",
+      "voteAverage": 7,
+      "genres": [
+        "דוקומנטרי",
+        "מלחמה ופוליטיקה"
+      ],
+      "firstAirDate": "2021-02-17",
+      "seasons": 1,
+      "trailerYoutubeId": "1S01VszVIt0",
+      "editorReview": "לתקן: המאבק על אמריקה — זו מהסדרות שגורמות לנו לפתוח את התגובות רק כדי לראות אם עוד מישהו קם ב-3 בלילה בשבילה."
+    },
+    {
+      "rank": 3,
+      "tmdbId": 313298,
+      "name": "The Dinosaurs",
+      "nameHe": "הדינוזאורים",
+      "overview": "סדרה תיעודית אפית שבוחנת את 165 מיליון השנים של הדינוזאורים על פני כדור הארץ, מהראשונים ועד לאחרונים שבהם, ואת הכוחות שעיצבו את האבולוציה שלהם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/2bk38qKdxvBbMBAPNFROBnWB8SR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/8X2R9uLys3SmkRuQAmSI96xxJAF.jpg",
+      "voteAverage": 8,
+      "genres": [
+        "דוקומנטרי"
+      ],
+      "firstAirDate": "2026-03-06",
+      "seasons": 1,
+      "trailerYoutubeId": "y4ZBSzYUTL0",
+      "editorReview": "הדינוזאורים — לא נשבע שנרדמנו על השעה, אבל בטוח שלא היה סיפור לפני."
+    },
+    {
+      "rank": 4,
+      "tmdbId": 100698,
+      "name": "Tiger King",
+      "nameHe": "חיות רעות",
+      "overview": "בעליו של גן חיות נכנס לסרטים ויוצא משליטה. סיפור אמיתי על רצח להשכיר בעולם התחתון של גידול חתולים גדולים, השופע דמויות אקסצנטריות.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/dXQCEjVth8P8L47XIsoRt0oL8Gw.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/8GGD7djS6oqTWcKwJb3uT833xeA.jpg",
+      "voteAverage": 6.9,
+      "genres": [
+        "דוקומנטרי",
+        "פשע"
+      ],
+      "firstAirDate": "2020-03-20",
+      "seasons": 2,
+      "trailerYoutubeId": "acTdxsoa428",
+      "editorReview": "חיות רעות — עוד סדרת פשע שמצליחה להרגיש כמו הראשונה שראינו בז'אנר."
+    },
+    {
+      "rank": 5,
       "tmdbId": 105177,
       "name": "Unsolved Mysteries",
       "nameHe": "תעלומות בלתי פתורות",
@@ -18,117 +88,10 @@
       "firstAirDate": "2020-07-01",
       "seasons": 3,
       "trailerYoutubeId": "oZ4FrgGILM8",
-      "editorReview": "תעלומות בלתי פתורות — היעלמויות, רציחות, ומקרים אמיתיים שלא נסגרו. לא בשביל צמרמורת זולה. בשביל מה שנשאר בלי תשובה."
-    },
-    {
-      "rank": 2,
-      "tmdbId": 87083,
-      "name": "Formula 1: Drive to Survive",
-      "nameHe": "Formula 1: המרוץ לניצחון",
-      "overview": "נהגים, מנהלים ובעלי קבוצות חיים במסלול המהיר – גם מחוץ למסלול המרוצים – במהלך עוד עונה קשוחה של מרוצי פורמולה 1.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/xefmNmSGCApfRPaqhIRTaAjFlpo.jpg",
-      "voteAverage": 8.2,
-      "genres": [
-        "דוקומנטרי"
-      ],
-      "firstAirDate": "2019-03-08",
-      "seasons": 8,
-      "trailerYoutubeId": "wtJPe1ksS6E",
-      "editorReview": "Formula 1: המרוץ לניצחון — נהגים ובעלי קבוצות, גם מחוץ למסלול, בעונה קשוחה. מהיר ומתועד. לא סיפור שהמצאנו."
-    },
-    {
-      "rank": 3,
-      "tmdbId": 76307,
-      "name": "Dirty Money",
-      "nameHe": "כסף מלוכלך",
-      "overview": "סדרת תחקירים החושפת מעשים של שחיתות תאגידית חסרת בושה, החל בהלוואות קצרות מועד עם ריבית גבוהה וכלה במכוניות שמיוצרות כך שיעברו את מבחני הפליטה במרמה.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/hAnNeIPSzV0a8jxE3nkEdCtYWp8.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/8uqazFt7EOoMHCpqxp6KX3DBTAZ.jpg",
-      "voteAverage": 7.1,
-      "genres": [
-        "פשע",
-        "דוקומנטרי"
-      ],
-      "firstAirDate": "2018-01-26",
-      "seasons": 2,
-      "trailerYoutubeId": "CsplLiZHbj0",
-      "editorReview": "כסף מלוכלך — שחיתות תאגידית, מהלוואות ועד מכוניות שבנויות לעבור מבחן. כועס, יבש, ושווה את השעה."
-    },
-    {
-      "rank": 4,
-      "tmdbId": 209167,
-      "name": "Conversations with a Killer: The Jeffrey Dahmer Tapes",
-      "nameHe": "שיחות עם רוצח: הקלטות של ג'פרי דאהמר",
-      "overview": "הרוצח הסדרתי ג'פרי דאהמר מתוודה על פשעיו המחרידים בראיונות חושפניים, המספקים הצצה מטרידה לתוך מוח מופרע.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/80i2UvVvwcWskaRwkjNg1wHWtC2.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/42iDbOtqWqPvI3FnP3KafLFrQq.jpg",
-      "voteAverage": 7.8,
-      "genres": [
-        "דוקומנטרי",
-        "פשע"
-      ],
-      "firstAirDate": "2022-10-07",
-      "seasons": 1,
-      "trailerYoutubeId": "sB7LEqzXl_Y",
-      "editorReview": "שיחות עם רוצח: הקלטות של ג'פרי דאהמר — דאהמר מדבר על מה שעשה. קשה לצפייה, ולא ערב. נשארנו כי השתיקה אחר כך יותר רועשת."
-    },
-    {
-      "rank": 5,
-      "tmdbId": 100698,
-      "name": "Tiger King",
-      "nameHe": "חיות רעות",
-      "overview": "בעליו של גן חיות נכנס לסרטים ויוצא משליטה. סיפור אמיתי על רצח להשכיר בעולם התחתון של גידול חתולים גדולים, השופע דמויות אקסצנטריות.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/dXQCEjVth8P8L47XIsoRt0oL8Gw.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/8GGD7djS6oqTWcKwJb3uT833xeA.jpg",
-      "voteAverage": 6.9,
-      "genres": [
-        "דוקומנטרי",
-        "פשע"
-      ],
-      "firstAirDate": "2020-03-20",
-      "seasons": 2,
-      "trailerYoutubeId": "acTdxsoa428",
-      "editorReview": "חיות רעות — בעל גן חיות יוצא משליטה, ורצח להשכיר בין חתולים גדולים. אמיתי, מוזר, ואי אפשר להאמין שזה קרה ככה."
+      "editorReview": "תעלומות בלתי פתורות — משהו באמת קרה לנו בפרק החמישי. לא נגלה מה, רק תגיעו לשם."
     },
     {
       "rank": 6,
-      "tmdbId": 313298,
-      "name": "The Dinosaurs",
-      "nameHe": "הדינוזאורים",
-      "overview": "סדרה תיעודית אפית שבוחנת את 165 מיליון השנים של הדינוזאורים על פני כדור הארץ, מהראשונים ועד לאחרונים שבהם, ואת הכוחות שעיצבו את האבולוציה שלהם.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/2bk38qKdxvBbMBAPNFROBnWB8SR.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/8X2R9uLys3SmkRuQAmSI96xxJAF.jpg",
-      "voteAverage": 8,
-      "genres": [
-        "דוקומנטרי",
-        "אנימציה"
-      ],
-      "firstAirDate": "2026-03-06",
-      "seasons": 1,
-      "trailerYoutubeId": "y4ZBSzYUTL0",
-      "editorReview": "הדינוזאורים — מאה שישים וחמש מיליון שנה של דינוזאורים, מהראשונים עד האחרונים. גדול, שקט, ולא צריך עלילה."
-    },
-    {
-      "rank": 7,
-      "tmdbId": 83880,
-      "name": "Our Planet",
-      "nameHe": "כוכב הלכת המופלא",
-      "overview": "סדרה תיעודית שאפתנית ומרשימה בהיקפה, המציגה את יופיו הטבעי של כדור הארץ ובוחנת את השפעתם של שינויי האקלים על כל היצורים החיים.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/oiyQ0EoGsGqLoIAEVY3qEjnwqs3.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/p8EUX6MPSNLxVwqO3fCYTi896Ro.jpg",
-      "voteAverage": 8.5,
-      "genres": [
-        "דוקומנטרי",
-        "משפחה"
-      ],
-      "firstAirDate": "2019-04-05",
-      "seasons": 2,
-      "trailerYoutubeId": "aETNYyrqNYE",
-      "editorReview": "כוכב הלכת המופלא — יופיו של כדור הארץ, ומה ששינויי האקלים עושים ליצורים שעליו. נשארנו כי זה הבית, לא כי יש טוויסט."
-    },
-    {
-      "rank": 8,
       "tmdbId": 213609,
       "name": "Life on Our Planet",
       "nameHe": "החיים על פני האדמה",
@@ -142,10 +105,10 @@
       "firstAirDate": "2023-10-25",
       "seasons": 1,
       "trailerYoutubeId": "xy1v0pzMP4g",
-      "editorReview": "החיים על פני האדמה — יצורים כובשים טריטוריה, מסתגלים, ושורדים. תיעוד שמרים את העיניים. בלי דמות לנחש."
+      "editorReview": "החיים על פני האדמה — זו מהסדרות שגורמות לנו לפתוח את התגובות רק כדי לראות אם עוד מישהו קם ב-3 בלילה בשבילה."
     },
     {
-      "rank": 9,
+      "rank": 7,
       "tmdbId": 96481,
       "name": "Rise of Empires: Ottoman",
       "nameHe": "העות'מאנים: לידתה של אימפריה",
@@ -161,24 +124,60 @@
       "firstAirDate": "2020-01-24",
       "seasons": 2,
       "trailerYoutubeId": "a0mn7clEGqA",
-      "editorReview": "העות'מאנים: לידתה של אימפריה — מהמט השני יוצא על קונסטנטינופול, והמערכה מזיזה היסטוריה. רחב, כבד, ולא בידור קל."
+      "editorReview": "העות'מאנים: לידתה של אימפריה — הצוות התערב על מי ישרוד לסוף העונה. יש כאלה שהפסידו כסף."
+    },
+    {
+      "rank": 8,
+      "tmdbId": 83880,
+      "name": "Our Planet",
+      "nameHe": "כוכב הלכת המופלא",
+      "overview": "סדרה תיעודית שאפתנית ומרשימה בהיקפה, המציגה את יופיו הטבעי של כדור הארץ ובוחנת את השפעתם של שינויי האקלים על כל היצורים החיים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/oiyQ0EoGsGqLoIAEVY3qEjnwqs3.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/p8EUX6MPSNLxVwqO3fCYTi896Ro.jpg",
+      "voteAverage": 8.5,
+      "genres": [
+        "דוקומנטרי",
+        "משפחה"
+      ],
+      "firstAirDate": "2019-04-05",
+      "seasons": 2,
+      "trailerYoutubeId": "aETNYyrqNYE",
+      "editorReview": "כוכב הלכת המופלא — קלילה בלי להיות שטחית — איזון שלא כל סדרה מוצאת."
+    },
+    {
+      "rank": 9,
+      "tmdbId": 76307,
+      "name": "Dirty Money",
+      "nameHe": "כסף מלוכלך",
+      "overview": "סדרת תחקירים החושפת מעשים של שחיתות תאגידית חסרת בושה, החל בהלוואות קצרות מועד עם ריבית גבוהה וכלה במכוניות שמיוצרות כך שיעברו את מבחני הפליטה במרמה.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/hAnNeIPSzV0a8jxE3nkEdCtYWp8.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/8uqazFt7EOoMHCpqxp6KX3DBTAZ.jpg",
+      "voteAverage": 7.1,
+      "genres": [
+        "פשע",
+        "דוקומנטרי"
+      ],
+      "firstAirDate": "2018-01-26",
+      "seasons": 2,
+      "trailerYoutubeId": "CsplLiZHbj0",
+      "editorReview": "כסף מלוכלך — מהסוג שגורם לדבר בלחישה גם כשצופים לבד בבית."
     },
     {
       "rank": 10,
-      "tmdbId": 105288,
-      "name": "Down to Earth with Zac Efron",
-      "nameHe": "זאק אפרון: עם שתי רגליים על הקרקע",
-      "overview": "השחקן זאק אפרון וגורו החיים הבריאים דארין אוליאן יוצאים למסע ברחבי העולם ומחפשים דרכים לחיות חיים בריאים ובני־קיימא.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/eGGHsfDkZXek0qGJ1wsuoVzHEOh.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/prs7zCDXmcoN0iDxac91LGO1QKZ.jpg",
-      "voteAverage": 7.7,
+      "tmdbId": 108298,
+      "name": "Challenger: The Final Flight",
+      "nameHe": "צ'לנג'ר: הטיסה האחרונה",
+      "overview": "מהנדסים, גורמים רשמיים ובני משפחה מספרים על אסון מעבורת החלל צ'לנג'ר ותוצאותיו מנקודת מבטם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/nJqCgP3vzu79mtf3i51Dv2B20Oy.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/xq7Ptqf7GX9BAXamONFzOPOR6Op.jpg",
+      "voteAverage": 7.2,
       "genres": [
         "דוקומנטרי"
       ],
-      "firstAirDate": "2020-07-10",
-      "seasons": 2,
-      "trailerYoutubeId": "oMzYiY5wcHU",
-      "editorReview": "זאק אפרון: עם שתי רגליים על הקרקע — זאק אפרון יוצא לחפש חיים בריאים יותר ברחבי העולם. נסיעה נעימה. לא לילה."
+      "firstAirDate": "2020-09-16",
+      "seasons": 1,
+      "trailerYoutubeId": "ILAeVAgqFV4",
+      "editorReview": "צ'לנג'ר: הטיסה האחרונה — עוד אחת שנכנסה לרשימה שלנו בלי שהתכוונו, ונשארה בה."
     }
   ]
 }

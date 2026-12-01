@@ -3,63 +3,43 @@
   "series": [
     {
       "rank": 1,
-      "tmdbId": 78191,
-      "name": "You",
-      "nameHe": "את",
-      "overview": "בחור מקסים להחריד ומסוכן בטירוף לא בוחל באמצעים כדי להיכנס לחייהן של הנשים שהוא אובססיבי כלפיהן.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/25tJvflLhPYbC4zLrNCRcx6rTfc.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/wY1US9I51xxkwDJXQp6ktmhfh2Z.jpg",
-      "voteAverage": 8,
+      "tmdbId": 42009,
+      "name": "Black Mirror",
+      "nameHe": "מראה שחורה",
+      "overview": "אנתולוגיה מרתקת של סיפורים מצמררים, החושפת את תכונותיו המעוותות ביותר של המין האנושי לצד חידושיו הגדולים ביותר, ועוד.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/vYGqegw5sDtVNLuW6EU8bSyKprL.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/dg3OindVAGZBjlT3xYKqIAdukPL.jpg",
+      "voteAverage": 8.3,
       "genres": [
-        "מסתורין",
-        "פשע",
-        "דרמה"
+        "מדע בדיוני ופנטזיה",
+        "דרמה",
+        "מסתורין"
       ],
-      "firstAirDate": "2018-09-09",
-      "seasons": 5,
-      "trailerYoutubeId": "v99ooSjCVhg",
-      "editorReview": "את — בחור מקסים שנכנס לחייהן של נשים בכל מחיר. לא נשארנו כי זה כיף. נשארנו כי אי אפשר להסיט מבט."
+      "firstAirDate": "2011-12-04",
+      "seasons": 7,
+      "trailerYoutubeId": "1iqra1ojEvM",
+      "editorReview": "מראה שחורה — שלוש לפנות בוקר והפה שלנו עדיין נפער מהתפנית הקודמת, אבל העונה הזו כבר מרגישה לנו סתמית וצפויה מדי. נשארנו ערים לילה לבן רק כדי לגלות יצירה שהפכה לנוסחתית, מטיפה ומשעממת."
     },
     {
       "rank": 2,
-      "tmdbId": 1424,
-      "name": "Orange Is the New Black",
-      "nameHe": "כתום זה השחור החדש",
-      "overview": "פייפר צ'פמן, אישה לבנה מהמעמד הבינוני-גבוה נשלחת לכלא למשך 15 חודשים בגלל פשע שביצעה לפני עשר שנים - הברחת מזוודה שמלאה בכסף מעסקאות סמים. המזוודה שייכת לאלכס - מבריחת סמים בינלאומית ובנוסף לכך בת זוגה לשעבר של פייפר. העלילה עוקבת אחר הדמויות השונות בכלא והתמודדות של פייפר מולן.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/5zrjW4jB69Y4bdemOnnYXHBVWCi.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/zJiWhsEYCy5BkFCBONoMnUunyZQ.jpg",
-      "voteAverage": 7.6,
+      "tmdbId": 69740,
+      "name": "Ozark",
+      "nameHe": "אוזרק",
+      "overview": "יועץ פיננסי גורר את משפחתו משיקגו אל הרי האוזרק במיזורי, שם הוא חייב להלבין 500 מיליון דולרים בחמש שנים כדי לפייס ברון סמים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/7FSzYFQZAuZuXuXYqrRkHut1clR.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/aatG9iVAUL7U7OyFEmupESpOrD2.jpg",
+      "voteAverage": 8.2,
       "genres": [
-        "דרמה",
-        "קומדיה",
-        "פשע"
+        "פשע",
+        "דרמה"
       ],
-      "firstAirDate": "2013-07-11",
-      "seasons": 7,
-      "trailerYoutubeId": "vY0qzXi5oJg",
-      "editorReview": "כתום זה השחור החדש — פייפר נכנסת לכלא על פשע ישן, ומוצאת שם עולם שלם. נשארנו בגלל הנשים, לא בגלל טוויסט."
+      "firstAirDate": "2017-07-21",
+      "seasons": 4,
+      "trailerYoutubeId": "5hAXVqrljbs",
+      "editorReview": "אוזרק — השארה של פה פעור בשלוש לפנות בוקר. ג'ייסון בייטמן ולורה ליני השאירו אותנו ערים כל הלילה עם דרמת פשע מבריקה שעלתה על כל הציפיות."
     },
     {
       "rank": 3,
-      "tmdbId": 63333,
-      "name": "The Last Kingdom",
-      "nameHe": "הממלכה האחרונה",
-      "overview": "במאה ה-9 לספירה, המדינה שאנו מכירים כיום כאנגליה הייתה מורכבת מממלכות נפרדות, וסבלה מפלישות של הויקינגים מדנמרק. הסדרה עוקבת אחר אות'רד, יורש עצר אנגלי לעיר \"בבנבורג\" שבהיותו ילד, נלקח בשבי עם הדנים וגדל בקרבם. דודו של אות'רד תבע בעלות על העיר והכריז על נאמנותו לדנים. בבגרותו, אות'רד חוזר על מנת לכבוש את העיר שנלקחה ממנו שלא כחוק, ואולי אף לאחד את כל ממלכות אנגליה תוך כדי שהוא נקרע בנאמנותו בין הדנים שגידלו אותו לאנגלים בני עמו.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
-      "voteAverage": 8.3,
-      "genres": [
-        "אקשן והרפתקאות",
-        "דרמה",
-        "מלחמה ופוליטיקה"
-      ],
-      "firstAirDate": "2015-10-10",
-      "seasons": 5,
-      "trailerYoutubeId": "NNBNX34mO34",
-      "editorReview": "הממלכה האחרונה — אות'רד נקרע בין הדנים שגידלו אותו לאנגלים בני עמו, במאה של פלישות. אפוס מוכר. הוא עדיין סוחף."
-    },
-    {
-      "rank": 4,
       "tmdbId": 65494,
       "name": "The Crown",
       "nameHe": "הכתר",
@@ -73,7 +53,26 @@
       "firstAirDate": "2016-11-04",
       "seasons": 6,
       "trailerYoutubeId": "JWtnJjn6ng0",
-      "editorReview": "הכתר — חייה של אליזבת, ומה שבנה את המלוכה. אלגנטי. לא הפתעה."
+      "editorReview": "הכתר — נשארנו ערים עד שלוש כדי לראות עוד. הפה שלנו נפער מול הטלוויזיה בלילה הלבן הזה."
+    },
+    {
+      "rank": 4,
+      "tmdbId": 82104,
+      "name": "The Order",
+      "nameHe": "המסדר",
+      "overview": "תלמיד קולג' הנחוש לנקום את דם אימו מצטרף למסדר סודי. מהר מאוד הוא מגלה שנקלע למלחמה בין אנשי זאב למכשפים העוסקים בקסמים אפלים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/bjFCxCFnLjEl39eEeFqpxGC6ruw.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/AtcZyZizpGhofYumo1JrjuIFkXv.jpg",
+      "voteAverage": 7.6,
+      "genres": [
+        "דרמה",
+        "מסתורין",
+        "מדע בדיוני ופנטזיה"
+      ],
+      "firstAirDate": "2019-03-07",
+      "seasons": 2,
+      "trailerYoutubeId": "iD-cFgDDuqM",
+      "editorReview": "המסדר — נשארנו ערים עד שלוש בגלל המהפכים האלה בעונה השנייה. הפה שלנו נפער כשהגזענים והאבירים הפכו לטירוף של ממש."
     },
     {
       "rank": 5,
@@ -91,63 +90,65 @@
       "firstAirDate": "2017-10-13",
       "seasons": 2,
       "trailerYoutubeId": "evdxH50J3rs",
-      "editorReview": "מיינד האנטר — שני סוכנים נכנסים לראש של רוצחים ומתקרבים יותר מדי. שקט, כבד, ונשאר אחרי שהפרק נגמר."
+      "editorReview": "מיינד האנטר — נשארנו ערים עד שלוש בגלל הפסיכולוגיה המרתקת והראיונות עם הרוצחים, והפה שלנו נפער מול האופן שבו הסדרה הזו ממציאה מחדש את דרמות הפשע. העונה הראשונה תפסה אותנו חזק, ולמרות שהשנייה פחות התחברה לנו, היצירה הזו השאירה אותנו מרותקים למסך כל הלילה."
     },
     {
       "rank": 6,
-      "tmdbId": 96677,
-      "name": "Lupin",
-      "nameHe": "לופן",
-      "overview": "הגנב הג'נטלמני אסאן דיופ שואב השראה מהרפתקאותיו של ארסן לופן, ויוצא להתנקם במשפחה העשירה שאחראית למות אביו.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/yeDvmW387pW0Z0r4PZW6rkKHwXx.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/aY7zv2pfk9H0QxaaL3PBjvalbKQ.jpg",
-      "voteAverage": 7.7,
-      "genres": [
-        "פשע",
-        "דרמה",
-        "מסתורין"
-      ],
-      "firstAirDate": "2021-01-08",
-      "seasons": 3,
-      "trailerYoutubeId": "ga0iTWXCGa0",
-      "editorReview": "לופן — חשבנו שננחש את הגניבה הבאה. אסאן, ששואב מארסן לופן ויוצא אחרי המשפחה שלקחה לו את האב, סגר לנו את הפה בכל פעם."
-    },
-    {
-      "rank": 7,
-      "tmdbId": 61222,
-      "name": "BoJack Horseman",
-      "nameHe": "בוג'ק הורסמן",
-      "overview": "בוג'ק הורסמן הוא כוכב עבר שכיכב בסיטקום טלוויזיוני בהיסטוריה חלופית של שנות ה-90, בה בני אדם חיים לצד גרסאות מואנשות של בעלי חיים. בוג'ק מחליט לחזור לתודעה הציבורית באמצעות ספר אוטוביוגרפי. בנוסף לכך, נאלץ בוג'ק להתמודד עם דרישותיה של סוכנתו וחברתו לשעבר פרינסס קרולין, התנהגותו הילדותית של שותפו לבית טוד, וכן עם יריבו הידידותי מיסטר פינאטבאטר, החבר של דיאן. הסדרה מהווה סאטירה על הוליווד, ידוענים, התמכרויות לסמים, חרדה ועל תעשיית הקולנוע והטלוויזיה האמריקאית.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/tJTgPVEYpbjFA4eSUMHP6pvanjV.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
+      "tmdbId": 4194,
+      "name": "Star Wars: The Clone Wars",
+      "nameHe": "מלחמת הכוכבים: מלחמות המשובטים",
+      "overview": "מלחמת המשובטים סוחפת את הגלקסיה ואבירי הג'די נאבקים כדי להשליט סדר ולהחזיר את השקט. אנקין וחבורתו יוצאים למלחמה נגד כוחות השחור ומשתפי הפעולה אבל הרוזן דוקו יעשה הכול כדי שהם יכשלו במשימתם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/pTIqhZuTwoEA5OOIzw58yhmi1ug.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
       "voteAverage": 8.5,
       "genres": [
+        "אקשן והרפתקאות",
+        "מדע בדיוני ופנטזיה",
         "אנימציה",
-        "קומדיה",
-        "דרמה"
-      ],
-      "firstAirDate": "2014-08-22",
-      "seasons": 6,
-      "trailerYoutubeId": "i1eJMig5Ik4",
-      "editorReview": "בוג'ק הורסמן — כוכב עבר בעולם של אנשים וחיות. צחקנו, ואז נשאר השקט. זו לא סתם קומדיה."
-    },
-    {
-      "rank": 8,
-      "tmdbId": 203857,
-      "name": "The Diplomat",
-      "nameHe": "הדיפלומטית",
-      "overview": "בעיצומו של משבר בינלאומי, דיפלומטית אמריקאית מנסה לתמרן בין תפקידה החשוב כשגרירת ארה\"ב בבריטניה לבין נישואיה הטעונים לכוכב פוליטי.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/eaBSRVOJ99keuhYBYN2I2NMwX40.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/hzznrBI07C2chXivlLYvEmQESP7.jpg",
-      "voteAverage": 7.6,
-      "genres": [
         "דרמה",
         "מלחמה ופוליטיקה"
       ],
-      "firstAirDate": "2023-04-20",
-      "seasons": 4,
-      "trailerYoutubeId": "lV6sJlBbhPs",
-      "editorReview": "הדיפלומטית — משבר בינלאומי ונישואים שמתפרקים באותו חדר. לא ציפינו שדיפלומטיה תשאיר אותנו ערים. נשארנו."
+      "firstAirDate": "2008-10-03",
+      "seasons": 7,
+      "trailerYoutubeId": "ZLW2jkd6E7g",
+      "editorReview": "מלחמת הכוכבים: מלחמות המשובטים — האדרנלין פה אמיתי — קשה להשהות באמצע קרב."
+    },
+    {
+      "rank": 7,
+      "tmdbId": 291507,
+      "name": "The Body",
+      "nameHe": "גוף ונשמה",
+      "overview": "ליל כל הקדושים. טקס חניכה של להקת רקדניות משתבש, והן שוקעות ברגשות אשם קתוליים, תשוקות טמאות וחזיונות רפאים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/r6pOom5lqbqsa0EByRDoelOXSes.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "voteAverage": 8.1,
+      "genres": [
+        "מסתורין",
+        "דרמה"
+      ],
+      "firstAirDate": "2026-11-11",
+      "seasons": 1,
+      "trailerYoutubeId": "wl7uj7n7DoY",
+      "editorReview": "גוף ונשמה — נשארנו ערים עד שלוש בגלל הליהוק והגישה ששברו את הכלים. הפה שלנו פשוט נשער, ולא יכולנו שלא לחזור לזה מיד שוב."
+    },
+    {
+      "rank": 8,
+      "tmdbId": 1424,
+      "name": "Orange Is the New Black",
+      "nameHe": "כתום זה השחור החדש",
+      "overview": "פייפר צ'פמן, אישה לבנה מהמעמד הבינוני-גבוה נשלחת לכלא למשך 15 חודשים בגלל פשע שביצעה לפני עשר שנים - הברחת מזוודה שמלאה בכסף מעסקאות סמים. המזוודה שייכת לאלכס - מבריחת סמים בינלאומית ובנוסף לכך בת זוגה לשעבר של פייפר. העלילה עוקבת אחר הדמויות השונות בכלא והתמודדות של פייפר מולן.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/5zrjW4jB69Y4bdemOnnYXHBVWCi.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/zJiWhsEYCy5BkFCBONoMnUunyZQ.jpg",
+      "voteAverage": 7.6,
+      "genres": [
+        "דרמה",
+        "קומדיה",
+        "פשע"
+      ],
+      "firstAirDate": "2013-07-11",
+      "seasons": 7,
+      "trailerYoutubeId": "vY0qzXi5oJg",
+      "editorReview": "כתום זה השחור החדש — נשארנו ערים עד שלוש בגלל פייפר צ'פמן והחוג החברתי החדש שלה. הפה שלנו נפער מול הסיפורים הטרגיים שלהן."
     },
     {
       "rank": 9,
@@ -166,24 +167,26 @@
       "firstAirDate": "2021-09-17",
       "seasons": 3,
       "trailerYoutubeId": "oqxAJKy0ii4",
-      "editorReview": "משחק הדיונון — משחקי ילדים, פרס ענק, ואנשים בקשיים שלא מבינים את המחיר. ישבנו בלי לזוז. הרעיון הזה סוגר את הפה."
+      "editorReview": "משחק הדיונון — נשארנו ערים כל הלילה וראינו את 456 המשתתפים משחקים על החיים שלהם בשביל כסף. הפה שלנו פשוט נפער מהקצב המטורף והמשחק האדיר של לי ג'ונג-ג'ה."
     },
     {
       "rank": 10,
-      "tmdbId": 199001,
-      "name": "My Life with the Walter Boys",
-      "nameHe": "חיי עם משפחת וולטר",
-      "overview": "בעקבות טרגדיה, נערה עוברת לגור עם המשפחה הגדולה של האפוטרופסית שלה בעיירה קטנה, ולומדת על אהבה, תקווה וחברוּת.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/gAOdOddXGSEcGIo58bUHRRRQ2ay.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/ntsEP1jUbLxz62MZqxmVfM5TNfX.jpg",
-      "voteAverage": 7.8,
+      "tmdbId": 61222,
+      "name": "BoJack Horseman",
+      "nameHe": "בוג'ק הורסמן",
+      "overview": "בוג'ק הורסמן הוא כוכב עבר שכיכב בסיטקום טלוויזיוני בהיסטוריה חלופית של שנות ה-90, בה בני אדם חיים לצד גרסאות מואנשות של בעלי חיים. בוג'ק מחליט לחזור לתודעה הציבורית באמצעות ספר אוטוביוגרפי. בנוסף לכך, נאלץ בוג'ק להתמודד עם דרישותיה של סוכנתו וחברתו לשעבר פרינסס קרולין, התנהגותו הילדותית של שותפו לבית טוד, וכן עם יריבו הידידותי מיסטר פינאטבאטר, החבר של דיאן. הסדרה מהווה סאטירה על הוליווד, ידוענים, התמכרויות לסמים, חרדה ועל תעשיית הקולנוע והטלוויזיה האמריקאית.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/tJTgPVEYpbjFA4eSUMHP6pvanjV.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
+      "voteAverage": 8.5,
       "genres": [
+        "אנימציה",
+        "קומדיה",
         "דרמה"
       ],
-      "firstAirDate": "2023-12-07",
-      "seasons": 3,
-      "trailerYoutubeId": "pHIXtOrHF80",
-      "editorReview": "חיי עם משפחת וולטר — טרגדיה, עיירה קטנה, ומשפחה גדולה שמלמדת על אהבה. נעים לערב. לא הלילה שנשארים בו בפה פעור."
+      "firstAirDate": "2014-08-22",
+      "seasons": 6,
+      "trailerYoutubeId": "i1eJMig5Ik4",
+      "editorReview": "בוג'ק הורסמן — נשארנו ערים עד שלוש בגלל אנימציה מצוירת שנוגעת בחיים עצמם, ופה נפער מול תהילה, התמכרות ודיכאון שפגעו בנו בול בלב. לילה לבן שלם על יצירה כזאת היה שווה כל רגע."
     }
   ]
 }

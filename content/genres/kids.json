@@ -17,30 +17,10 @@
       "firstAirDate": "1969-11-10",
       "seasons": 56,
       "trailerYoutubeId": "inAuIHmGiug",
-      "editorReview": "רחוב סומסום — ארבעים שנה של ילדים ברחוב אחד. זה לא דירוג של לילה לבן. זה מה שמשאירים פתוח בבית."
+      "editorReview": "רחוב סומסום — מהסדרות שילדים מבקשים לצפות בהן שוב — וזה עובר את הבדיקה האמיתית."
     },
     {
       "rank": 2,
-      "tmdbId": 68073,
-      "name": "The Loud House",
-      "nameHe": "הרעשנים",
-      "overview": "לינקולן רעש הוא ילד בן 11 המתגורר בבית אחד עם 10 אחיותיו: לורי הבכורה והאחראית, לני היפהפייה האיטית במקצת, לונה המתעתדת להפוך לכוכבת רוק, לואן חובבת הקונדסים, לין האתלטית האנרגטית, לוסי הגותית, לולה ולאנה- תאומות שהן גם הפכים מוחלטים, ליסה שהיא עילוי אינטלקטואלי והתינוקת לילי שאין לה עדיין תכונות אבל סביר להניח שיהיו לה כשתתבגר. לינקולן חייב להתמודד עם מריבות הקשורות לפיצה, כסף, טלוויזיה ועניינים בכיתה ולאהבה אך בסוף הכל מסתדר.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/lIpwNy5U1DpvYaURBOx3zRA3G6t.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/jQmYRTt29hTNFGdNdwFVazOrDpO.jpg",
-      "voteAverage": 7.8,
-      "genres": [
-        "אנימציה",
-        "קומדיה",
-        "משפחה",
-        "ילדים"
-      ],
-      "firstAirDate": "2016-05-02",
-      "seasons": 10,
-      "trailerYoutubeId": "raZ-gfTf1Z4",
-      "editorReview": "הרעשנים — לינקולן ועשר אחיות בבית אחד. רעש וצחוק. ערב משפחתי, לא לילה של מבוגרים."
-    },
-    {
-      "rank": 3,
       "tmdbId": 2328,
       "name": "Power Rangers",
       "nameHe": "פאוור ריינג'רס",
@@ -56,10 +36,10 @@
       "firstAirDate": "1993-08-28",
       "seasons": 30,
       "trailerYoutubeId": "igDQns34c3s",
-      "editorReview": "פאוור ריינג'רס — נערים רגילים מקבלים כוח ונלחמים ברשע. צבעוני, לילדים, ובלי יומרה."
+      "editorReview": "פאוור ריינג'רס — הפה שלנו נפער כשראינו את הרובוטים הענקיים והתלבושות מחליפות הצבעים בכל עונה מחדש. זה לילה לבן של נוסטלגיה פרועה, גם אם העלילה פשוטה ולפעמים הכל מרגיש כמו העתקה אחת ארוכה."
     },
     {
-      "rank": 4,
+      "rank": 3,
       "tmdbId": 93741,
       "name": "Jurassic World Camp Cretaceous",
       "nameHe": "עולם היורה: מחנה הקרטיקון",
@@ -76,7 +56,28 @@
       "firstAirDate": "2020-09-18",
       "seasons": 5,
       "trailerYoutubeId": "CRTIrK3Kku8",
-      "editorReview": "עולם היורה: מחנה הקרטיקון — שישה בני נוער במחנה, והדינוזאורים יוצאים מהכלובים. מתח לקהל צעיר. ההפתעה צפויה, והריצה עובדת."
+      "editorReview": "עולם היורה: מחנה הקרטיקון — נשארנו ערים עד שלוש בגלל האנימציה והעלילה שפשוט הפילו לנו את הלסת. איזה כיף לצלול ככה אל מאחורי הקלעים של הסרטים."
+    },
+    {
+      "rank": 4,
+      "tmdbId": 237512,
+      "name": "Jurassic World: Chaos Theory",
+      "nameHe": "עולם היורה: תאוריית הכאוס",
+      "overview": "חבורת מחנה הקרטיקון מתאחדת כדי לפתור תעלומה וחושפת קנוניה עולמית שמעמידה בסכנה את הדינוזאורים – וגם את חבריה עצמם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
+      "voteAverage": 8.3,
+      "genres": [
+        "אנימציה",
+        "אקשן והרפתקאות",
+        "מדע בדיוני ופנטזיה",
+        "ילדים",
+        "משפחה"
+      ],
+      "firstAirDate": "2024-05-24",
+      "seasons": 4,
+      "trailerYoutubeId": "ftbjh-3OsuA",
+      "editorReview": "עולם היורה: תאוריית הכאוס — קסם שעובד גם למי שחושב שאנימציה זו רק לילדים."
     },
     {
       "rank": 5,
@@ -97,37 +98,16 @@
       "firstAirDate": "2022-07-14",
       "seasons": 3,
       "trailerYoutubeId": "KBB34OWS7P4",
-      "editorReview": "קונג פו פנדה: אביר הדרקון — פו יוצא להחזיר כלי נשק שנגנבו, עם שותפים בדרך. הרפתקה קלה. לא לילה של מבוגרים."
+      "editorReview": "קונג פו פנדה: אביר הדרקון — מהסוג שצופים בו \"בשביל הילדים\" ונשארים בשביל עצמכם."
     },
     {
       "rank": 6,
-      "tmdbId": 237512,
-      "name": "Jurassic World: Chaos Theory",
-      "nameHe": "עולם היורה: תאוריית הכאוס",
-      "overview": "חבורת מחנה הקרטיקון מתאחדת כדי לפתור תעלומה וחושפת קנוניה עולמית שמעמידה בסכנה את הדינוזאורים – וגם את חבריה עצמם.",
-      "posterPath": "https://image.tmdb.org/t/p/w342/c2Od0cY2IeayDj5osUxZSAD1QK.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
-      "voteAverage": 8.3,
-      "genres": [
-        "אנימציה",
-        "אקשן והרפתקאות",
-        "מדע בדיוני ופנטזיה",
-        "ילדים",
-        "משפחה"
-      ],
-      "firstAirDate": "2024-05-24",
-      "seasons": 4,
-      "trailerYoutubeId": "ftbjh-3OsuA",
-      "editorReview": "עולם היורה: תאוריית הכאוס — חבורת המחנה חוזרת לתעלומה, וקנוניה מאיימת על הדינוזאורים וגם עליהם. עוד פרק באותו עולם."
-    },
-    {
-      "rank": 7,
       "tmdbId": 106393,
       "name": "Star Trek: Prodigy",
       "nameHe": "מסע בין כוכבים: פרודיג'י",
       "overview": "שישה שבויים חייזרים מרביע דלתא מוצאים חללית נטושה, בעזרתה נמלטים ממושבת כרייה ממנה איש לא הצליח להימלט ויוצאים בה להרפתקאות ברחבי הגלקסיה.",
       "posterPath": "https://image.tmdb.org/t/p/w342/Aqub3PSzLm2F398vitkbkxjopjO.jpg",
-      "backdropPath": "https://image.tmdb.org/t/p/w1280/nmT2Tgk9TZlYDCciQdQ4HI5rytl.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/9WXRqIyNIV1J272dC3RdlT5aAOb.jpg",
       "voteAverage": 7.2,
       "genres": [
         "אנימציה",
@@ -137,10 +117,10 @@
       "firstAirDate": "2021-10-28",
       "seasons": 2,
       "trailerYoutubeId": "dyTSDDR_1Dk",
-      "editorReview": "מסע בין כוכבים: פרודיג'י — שישה שבויים מוצאים חללית ובורחים ממושבת כרייה. הרפתקה לילדים. צבעונית, לא מפתיעה."
+      "editorReview": "מסע בין כוכבים: פרודיג'י — צבעונית, חכמה, ומצליחה להגיד משהו אמיתי בלי להתנשא."
     },
     {
-      "rank": 8,
+      "rank": 7,
       "tmdbId": 95594,
       "name": "Fast & Furious Spy Racers",
       "nameHe": "מהיר ועצבני: מרגלים על הכביש",
@@ -157,10 +137,10 @@
       "firstAirDate": "2019-12-26",
       "seasons": 6,
       "trailerYoutubeId": "Dtwx1rvd-eA",
-      "editorReview": "מהיר ועצבני: מרגלים על הכביש — טוני טורטו וחברים מגויסים לרגל אחרי מרוצי רחוב. מהיר, קל, לערב עם ילדים."
+      "editorReview": "מהיר ועצבני: מרגלים על הכביש — עצרנו את הפרק כמה פעמים רק כדי להעריך פריים בודד."
     },
     {
-      "rank": 9,
+      "rank": 8,
       "tmdbId": 77606,
       "name": "The Boss Baby: Back in Business",
       "nameHe": "בייבי בוס: גדול בעסקים",
@@ -178,7 +158,27 @@
       "firstAirDate": "2018-04-06",
       "seasons": 4,
       "trailerYoutubeId": "WGNwOoWnOMw",
-      "editorReview": "בייבי בוס: גדול בעסקים — תינוק מביא את האח הגדול למשרד ומלמד אותו עסקים. צחוק קצר. לא יותר מזה."
+      "editorReview": "בייבי בוס: גדול בעסקים — מהסוג שצופים בו \"בשביל הילדים\" ונשארים בשביל עצמכם."
+    },
+    {
+      "rank": 9,
+      "tmdbId": 74728,
+      "name": "Carmen Sandiego",
+      "nameHe": "כרמן סנדייגו",
+      "overview": "כרמן סנדייגו, גנבת מיומנת שמשתמשת בכישוריה לטובה, מגיעה לכל מקום בעולם כדי לסכל את התוכניות הזדוניות של ארגון וייל – בעזרת שותפיה המנוסים.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/nJeeFAtarEDsfwQbzZQyaJI4zy7.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/rpouileCT7DFfMbJoWQfOST1O8U.jpg",
+      "voteAverage": 7.9,
+      "genres": [
+        "אנימציה",
+        "אקשן והרפתקאות",
+        "פשע",
+        "ילדים"
+      ],
+      "firstAirDate": "2019-01-18",
+      "seasons": 4,
+      "trailerYoutubeId": "4mooXTrcvNg",
+      "editorReview": "כרמן סנדייגו — צבעונית, חכמה, ומצליחה להגיד משהו אמיתי בלי להתנשא."
     },
     {
       "rank": 10,
@@ -198,7 +198,7 @@
       "firstAirDate": "2022-12-15",
       "seasons": 3,
       "trailerYoutubeId": "2rShZls4Ffw",
-      "editorReview": "סוניק פריים — היקום נשבר, וסוניק רץ בין ממדים כדי למצוא את החברים. צבעוני ומהיר. לקהל שכבר אוהב אותו."
+      "editorReview": "סוניק פריים — עצרנו את הפרק כמה פעמים רק כדי להעריך פריים בודד."
     }
   ]
 }
