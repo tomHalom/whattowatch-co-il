@@ -34,6 +34,7 @@ const genres = [
   { slug: 'anime',       label: 'אנימה',       icon: '⚔️' },
   { slug: 'israeli',     label: 'ישראלי',      icon: '🇮🇱' },
   { slug: 'christmas',   label: 'חג המולד',   icon: '🎄' },
+  { slug: 'winter',      label: 'יום חורף',    icon: '🍜' },
 ]
 
 useHead({
@@ -90,7 +91,7 @@ if (current.value) {
           מה לראות ב{{ current.monthLabel }}
         </h1>
         <p class="mt-3 max-w-xl text-mist-grey leading-relaxed">
-          עשר סדרות בנטפליקס לערב הזה.
+          עשר סדרות נדירות בנטפליקס לחודש הזה.
         </p>
         <NuxtLink
           to="/#picks"
@@ -153,7 +154,7 @@ if (current.value) {
           :key="g.slug"
           :to="`/netflix/genre/${g.slug}`"
           class="flex items-center gap-2 rounded-lg border bg-charcoal-deep px-4 py-2.5 text-sm transition-all duration-200"
-          :class="g.slug === 'christmas'
+          :class="g.slug === 'christmas' || g.slug === 'winter'
             ? 'border-sunset-gold font-bold text-milk-parchment hover:bg-sunset-gold hover:text-charcoal-night'
             : 'border-charcoal-line text-mist-grey hover:border-sunset-gold hover:text-sunset-gold'"
         >

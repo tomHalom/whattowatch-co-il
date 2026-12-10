@@ -18,6 +18,7 @@ const seriesEntry = z.object({
   newSeasonNumber: z.number().optional(),
   trailerYoutubeId: z.string().nullable(),
   editorReview: z.string().optional(),
+  comfortDish: z.string().optional(),
 })
 
 const faqEntry = z.object({

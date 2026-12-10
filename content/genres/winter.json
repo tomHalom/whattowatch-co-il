@@ -1,0 +1,152 @@
+{
+  "slug": "winter",
+  "series": [
+    {
+      "rank": 1,
+      "tmdbId": 92408,
+      "name": "深夜食堂: Tokyo Stories",
+      "nameHe": "מסעדת חצות: סיפורי טוקיו",
+      "overview": "לקוחות של מסעדה יפנית רגילה לכל הדעות יוצרים קשרים פשוטים אך עמוקים זה עם זה על בסיס חיבתם המשותפת למנה מסוימת.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/90vOo0UYXCMFpFNp6OEO6J583x.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/ok21yy5ftfRDtP0d5c6CXKQTTVy.jpg",
+      "voteAverage": 8,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2016-10-21",
+      "seasons": 3,
+      "trailerYoutubeId": "OCGDVHjPX0c",
+      "editorReview": "מסעדת חצות: סיפורי טוקיו — מסעדה שנפתחת אחרי חצות, ומנה אחת שמחברת את מי שנכנס. אין פשע. יש שולחן, ונשארים עד שהאורות נדלקים.",
+      "comfortDish": "ראמן, או אורז עם ביצה אם אין כוח לראמן"
+    },
+    {
+      "rank": 2,
+      "tmdbId": 111625,
+      "name": "Dash & Lily",
+      "nameHe": "דאש ולילי",
+      "overview": "הפכים משלימים? דאש הציני ולילי האופטימית מחליפים הודעות ואתגרים במחברת אדומה שהם משאירים זה לזו בנקודות שונות ברחבי ניו יורק בתקופת חג המולד.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/eqBW1sqUxtOf1arBUAWNPJP5msD.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/1NIb44z6hiskn6c5ImbyAvDoBR3.jpg",
+      "voteAverage": 7.8,
+      "genres": [
+        "קומדיה",
+        "דרמה"
+      ],
+      "firstAirDate": "2020-11-10",
+      "seasons": 1,
+      "trailerYoutubeId": "244pC49kX3Q",
+      "editorReview": "דאש ולילי — מחברת אדומה בניו יורק של החורף, ציני מול אופטימית. עונה אחת. אפשר לעצור בין פתק לפתק בלי לאבד את הערב.",
+      "comfortDish": "שוקו חם עם מרשמלו"
+    },
+    {
+      "rank": 3,
+      "tmdbId": 95612,
+      "name": "Hjem til jul",
+      "nameHe": "חבר לחג",
+      "overview": "יוהאנה בת ה-30 ומשהו מנווטת בין רומנטיקה לדרמות משפחתיות בעונת החגים ומאזנת בין אקסים לקשרים חדשים בחיפוש אחרי חיבור אמיתי.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/dBfIVLWMd58qEXoZ0pjXn8IHLW9.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/yhzrN644c0ax3CrZnfzkQWD4aVX.jpg",
+      "voteAverage": 7.4,
+      "genres": [
+        "דרמה",
+        "קומדיה"
+      ],
+      "firstAirDate": "2019-12-05",
+      "seasons": 3,
+      "trailerYoutubeId": "_U2m1x5pmKM",
+      "editorReview": "חבר לחג — יוהאנה, שלג, ומשפחה שלא סוגרת את הפה. שלוש עונות. לא ממהרת, ודווקא בגלל זה השמיכה נשארת.",
+      "comfortDish": "מרק כתום"
+    },
+    {
+      "rank": 4,
+      "tmdbId": 88324,
+      "name": "Virgin River",
+      "nameHe": "וירג'ין ריבר",
+      "overview": "סדרת דרמה רומנטית של נטפליקס עם אלכסנדרה ברקנרידג' (\"החיים עצמם\"), מרטין הנדרסון (\"האנטומיה של גריי\") וטים מת'יסון (\"חשיפה לדרום\"), המבוססת על סדרת הספרים הפופולרית של רובין קאר.\n\nאחות מומחית שמחפשת התחלה חדשה עוברת מלוס אנג'לס לעיירה נידחת בצפון קליפורניה, ומופתעת ממה (וממי) שהיא מוצאת שם.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/oHEqfmSWR4Ex4V4AJyUn8HGHHnt.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/m1nuMHBCiNy6pMGzRAdH5frNesN.jpg",
+      "voteAverage": 7.9,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2019-12-06",
+      "seasons": 7,
+      "trailerYoutubeId": "DMNjH5MlQXc",
+      "editorReview": "וירג'ין ריבר — אחות שעוברת לעיירה קטנה ומוצאת שם יותר מדי אנשים. שבע עונות, אז זה לא לערב אחד. מתאים לסוף שבוע ארוך עם סיר על הכיריים.",
+      "comfortDish": "נזיד בקר"
+    },
+    {
+      "rank": 5,
+      "tmdbId": 82596,
+      "name": "Emily in Paris",
+      "nameHe": "אמילי בפריז",
+      "overview": "תשוקות חדשות. אופנה חדשה. אמילי חדשה? אשפית שיווק אמיצה מארה\"ב מתקבלת לעבודת חלומותיה בפריז – ופורשת כנפיים בחיים ובאהבה.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/hV9X5W0xdJCV7Rwp7o7Wql2pFqg.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "voteAverage": 7.5,
+      "genres": [
+        "דרמה",
+        "קומדיה"
+      ],
+      "firstAirDate": "2020-10-02",
+      "seasons": 5,
+      "trailerYoutubeId": "lptctjAT-Mk",
+      "editorReview": "אמילי בפריז — עבודה, מאפה, ופריז שלא מבקשת שתביני צרפתית. קליל בכוונה. שמים ברקע כשהחלון רטוב.",
+      "comfortDish": "שוקו סמיך"
+    },
+    {
+      "rank": 6,
+      "tmdbId": 91239,
+      "name": "Bridgerton",
+      "nameHe": "ברידג'רטון",
+      "overview": "שמיניית בני ברידג'רטון המלוכדת מחפשת אהבה ואושר בחברה הגבוהה של לונדון.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/75nzsvJ6hpJeT9GRcr0zt0qLTH5.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/6umsRLI7t0ydFwCl0JNEIO0q2LH.jpg",
+      "voteAverage": 8,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2020-12-25",
+      "seasons": 4,
+      "trailerYoutubeId": "gpv7ayf_tyE",
+      "editorReview": "ברידג'רטון — אחים שמחפשים אהבה בחברה גבוהה. ארבע עונות. יפה, מוכר בצורתו, ויושב מצוין מתחת לשמיכה.",
+      "comfortDish": "תה עם חלב ופרוסת עוגה"
+    },
+    {
+      "rank": 7,
+      "tmdbId": 124834,
+      "name": "Heartstopper",
+      "nameHe": "עוצר נשימה",
+      "overview": "סדרת התבגרות על צ'ארלי וניק, שני נערים שמחפשים את דרכם בבית הספר, מתנסים באהבות ראשונות, ומגלים שהקשר הבלתי צפוי ביניהם עשוי להיות יותר מסתם חברות.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/dQc0QbDiHjGmWxTfKtBgYtS4bj5.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+      "voteAverage": 8.6,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2022-04-22",
+      "seasons": 3,
+      "trailerYoutubeId": "FrK4xPy4ahg",
+      "editorReview": "עוצר נשימה — שני נערים, בית ספר, ואהבה ראשונה שלא צועקת. שלוש עונות קצרות. ערב רך, לא לילה של מתח.",
+      "comfortDish": "שוקו, בלי דיון"
+    },
+    {
+      "rank": 8,
+      "tmdbId": 102904,
+      "name": "Sweet Magnolias",
+      "nameHe": "מגנוליות מופלאות",
+      "overview": "החברות הטובות מאדי, הלן ודיינה סו תומכות זו בזו ומתמודדות עם מערכות יחסים, בני משפחה וקריירה בעיירה הדרומית הקטנה סרנטי.",
+      "posterPath": "https://image.tmdb.org/t/p/w342/sz5byTJsZPDicXmSIoLmGyQYweF.jpg",
+      "backdropPath": "https://image.tmdb.org/t/p/w1280/wt60Q4doM2vrubiCsutwaeWncLL.jpg",
+      "voteAverage": 7.7,
+      "genres": [
+        "דרמה"
+      ],
+      "firstAirDate": "2020-05-19",
+      "seasons": 5,
+      "trailerYoutubeId": "TEgrH93KLgY",
+      "editorReview": "מגנוליות מופלאות — שלוש חברות בעיירה קטנה, ושיחות שלא דורשות ריכוז. חמש עונות. אפשר להירדם באמצע ולחזור מחר.",
+      "comfortDish": "פשטידה מהתנור"
+    }
+  ]
+}

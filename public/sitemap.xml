@@ -86,6 +86,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://whattowatch-co-il.vercel.app/netflix/genre/winter</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://whattowatch-co-il.vercel.app/netflix/genre/christmas</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -117,6 +122,11 @@
   </url>
   <url>
     <loc>https://whattowatch-co-il.vercel.app/providers/netflix/series/die-kaiserin-131488</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://whattowatch-co-il.vercel.app/providers/netflix/series/푸른길-300523</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

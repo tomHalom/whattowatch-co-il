@@ -67,6 +67,7 @@
       </div>
 
       <p v-if="editorReview" class="card-review">{{ editorReview }}</p>
+      <p v-if="comfortDish" class="card-dish">ליד זה: {{ comfortDish }}</p>
 
       <!-- Footer CTA -->
       <div class="card-footer">
@@ -96,6 +97,7 @@ const props = defineProps<{
   genres?: string[]
   trailerYoutubeId?: string | null
   editorReview?: string
+  comfortDish?: string
   tmdbId?: number
   isNew?: boolean
   badge?: string
@@ -387,6 +389,13 @@ function starClass(i: number) {
 }
 
 /* Overview */
+.card-dish {
+  margin: 0.4rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: #E8A33D;
+}
+
 .card-review {
   font-size: 0.8rem;
   line-height: 1.55;

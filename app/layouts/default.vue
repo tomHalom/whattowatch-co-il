@@ -14,6 +14,7 @@ const genres = [
   { slug: 'anime',       label: 'אנימה' },
   { slug: 'israeli',     label: '🇮🇱 ישראלי' },
   { slug: 'christmas',   label: '🎄 חג המולד' },
+  { slug: 'winter',      label: '🍜 יום חורף' },
 ]
 </script>
 
@@ -87,7 +88,7 @@ const genres = [
                 :key="g.slug"
                 :to="`/netflix/genre/${g.slug}`"
                 class="block px-4 py-2 text-sm hover:text-sunset-gold hover:bg-charcoal-line/40 first:rounded-t-lg last:rounded-b-lg transition-colors"
-                :class="g.slug === 'christmas' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
+                :class="g.slug === 'christmas' || g.slug === 'winter' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
               >
                 {{ g.label }}
               </NuxtLink>
@@ -117,7 +118,7 @@ const genres = [
               :key="g.slug"
               :to="`/netflix/genre/${g.slug}`"
               class="rounded-full bg-charcoal-line px-3 py-1 text-xs"
-              :class="g.slug === 'christmas' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
+              :class="g.slug === 'christmas' || g.slug === 'winter' ? 'font-bold text-milk-parchment' : 'text-mist-grey'"
               @click="mobileMenuOpen = false"
             >
               {{ g.label }}

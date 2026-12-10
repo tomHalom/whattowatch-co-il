@@ -930,6 +930,20 @@ const GENRE_DEFS = {
     // לא מוצא אותו; מוסיפים חיפוש שם ידוע כתוסף.
     supplementalTitles: ['Hit & Run', 'The Spy', 'Losing Alice', 'Kupp', 'The Beauty Queen of Jerusalem'],
   },
+  winter: {
+    kind: 'curated',
+    handList: true,
+    titles: [
+      'Midnight Diner',
+      'Dash & Lily',
+      'Hjem til jul',
+      'Virgin River',
+      'Emily in Paris',
+      'Bridgerton',
+      'Heartstopper',
+      'Sweet Magnolias',
+    ],
+  },
   christmas: {
     kind: 'curated',
     titles: [
@@ -1021,6 +1035,10 @@ async function collectGenreCandidates(def) {
 async function generateGenreShowcase(slug) {
   const def = GENRE_DEFS[slug]
   if (!def) throw new Error(`Unknown genre slug: ${slug}`)
+  if (def.handList) {
+    console.log(`[fetchGenreShowcases] ${slug}: רשימה זמנית שנכתבה ידנית — לא דורסים`)
+    return { slug, count: null, skipped: true }
+  }
 
   const candidates = await collectGenreCandidates(def)
   const chosen = []
