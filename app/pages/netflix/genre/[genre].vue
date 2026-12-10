@@ -97,6 +97,15 @@ const GENRE_META: Record<string, GenreMeta> = {
       'חלק מהסדרות כאן קצרות ומתאימות לסוף שבוע. חלקן כמה עונות. המספר על הכרטיס חשוב יותר מההייפ. המשפט של הצוות אומר למי זה מתאים: מי שמחפש מתח, מי שמחפש בית, ומי שרק רוצה עברית בלי תרגום.',
     ],
   },
+  winter: {
+    label: 'יום חורף', labelEn: 'Winter', keywords: 'סדרות ליום חורף, מה לראות כשקר בחוץ, סדרות נטפליקס לחורף',
+    description: 'סדרות כיפיות ליום חורף קר בנטפליקס, וליד כל אחת מנה חמה.',
+    intro: [
+      'בחוץ קר, בבית חם, והשאלה היא לא איזו סדרה תשנה לכם את החיים. השאלה היא מה שמים עכשיו, ומה עולה על הכיריים ליד זה.',
+      'הסדרות כאן כיפיות בכוונה. אין מתח שדורש שתעצרו באמצע ביס, ואין עונה שחייבים לסיים לפני שהמרק מתקרר. חלקן עונה אחת לערב, חלקן כמה עונות לסוף שבוע ארוך.',
+      'ליד כל סדרה כתובה מנה אחת. לא מתכון, לא מסעדה. רק מה שהיינו שמים על השולחן בזמן הצפייה.',
+    ],
+  },
   christmas: {
     label: 'חג המולד', labelEn: 'Christmas', keywords: 'חג המולד נטפליקס, סדרות לחג המולד, מה לראות בחג המולד',
     description: 'עשר סדרות בנטפליקס לחג המולד: ערב ליד האח, רומנטיקה וקומדיה, עם תקציר וטריילר.',
@@ -151,6 +160,7 @@ function guideId(item: { tmdbId: number; name: string }) {
 const pageTitle = computed(() => {
   if (genre === 'israeli') return 'סדרות ישראליות בנטפליקס'
   if (genre === 'christmas') return 'חג המולד בנטפליקס — מה לשים בערב'
+  if (genre === 'winter') return 'יום חורף קר — סדרה ומנה חמה'
   return `סדרות ${meta.value.label} בנטפליקס — המומלצות ביותר`
 })
 
@@ -177,6 +187,27 @@ const topLink = computed(() => {
 const faqItems = computed<Array<{ question: string; answer: string; link?: { to: string; label: string } }>>(() => {
   const topLabel = top.value ? (top.value.nameHe || top.value.name) : null
   const count = series.value.length
+
+  if (genre === 'winter') {
+    const dish = top.value && 'comfortDish' in top.value ? top.value.comfortDish : null
+    return [
+      {
+        question: 'מה לשים ביום חורף קר?',
+        answer: topLabel
+          ? `מתחילים ב"${topLabel}"${dish ? `, וליד זה ${dish}` : ''}. אחר כך יורדים ברשימה לפי כמה ארוך הערב.`
+          : 'הרשימה נפתחת בסדרות שאפשר לשבת איתן בלי לקום, וליד כל אחת כתובה מנה חמה.',
+        link: topLink.value,
+      },
+      {
+        question: 'יש משהו לערב אחד?',
+        answer: 'דאש ולילי היא עונה אחת, ואפשר לעצור בין פתק לפתק. וירג׳ין ריבר, ברידג׳רטון ומגנוליות מופלאות הן לסוף שבוע ארוך.',
+      },
+      {
+        question: 'צריך לבשל ברצינות?',
+        answer: 'לא. ליד כל סדרה יש מנה אחת, לא מתכון. שוקו, מרק או פשטידה מספיקים.',
+      },
+    ]
+  }
 
   if (genre === 'christmas') {
     const second = series.value[1]
@@ -274,6 +305,7 @@ const OTHER_GENRES = [
   { slug: 'anime',       label: 'אנימה' },
   { slug: 'israeli',     label: '🇮🇱 ישראלי' },
   { slug: 'christmas',   label: '🎄 חג המולד' },
+  { slug: 'winter',      label: '🍜 יום חורף' },
 ]
 const otherGenres = computed(() => OTHER_GENRES.filter((g) => g.slug !== genre))
 
@@ -301,12 +333,16 @@ const watermarkUrl = computed(() => {
           ]"
         />
         <p v-if="genre === 'christmas'" class="christmas-stamp mt-4"><span aria-hidden="true">🎄</span> חג המולד</p>
+        <p v-else-if="genre === 'winter'" class="christmas-stamp mt-4"><span aria-hidden="true">🍜</span> יום חורף</p>
         <h1 class="mt-4 font-display text-3xl font-black text-milk-parchment md:text-4xl">
           <template v-if="genre === 'israeli'">
             סדרות ישראליות בנטפליקס
           </template>
           <template v-else-if="genre === 'christmas'">
             חג המולד בנטפליקס — מה לשים בערב
+          </template>
+          <template v-else-if="genre === 'winter'">
+            יום חורף קר — סדרה ומנה חמה
           </template>
           <template v-else>
             סדרות {{ meta.label }} בנטפליקס — המומלצות ביותר
@@ -332,6 +368,7 @@ const watermarkUrl = computed(() => {
           :genres="item.genres"
           :trailer-youtube-id="item.trailerYoutubeId"
           :editor-review="item.editorReview"
+          :comfort-dish="item.comfortDish"
           :tmdb-id="guideId(item)"
           @open-modal="open(item)"
         />
@@ -356,7 +393,7 @@ const watermarkUrl = computed(() => {
           :key="g.slug"
           :to="`/netflix/genre/${g.slug}`"
           class="rounded-full border px-4 py-1.5 text-sm transition-colors"
-          :class="g.slug === 'christmas'
+          :class="g.slug === 'christmas' || g.slug === 'winter'
             ? 'border-sunset-gold font-bold text-milk-parchment hover:bg-sunset-gold hover:text-charcoal-night'
             : 'border-charcoal-line text-mist-grey hover:border-sunset-gold hover:text-sunset-gold'"
         >{{ g.label }}</NuxtLink>
